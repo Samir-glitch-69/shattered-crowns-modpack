@@ -1,0 +1,8 @@
+mods/*.jar
+!mods/*.pw.toml
+logs/
+crash-reports/
+saves/
+resourcepacks/
+shaderpacks/
+.probe/
