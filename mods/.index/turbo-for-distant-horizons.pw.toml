@@ -1,0 +1,22 @@
+filename = 'dhturbo-forge-1.20.1-1.6.3.jar'
+name = 'Turbo for Distant Horizons'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.6.3+1.20.1-forge'
+
+[download]
+hash = '74e3949158d07a22417ffd0d712e5f78cd3c37b68345b998319ac8843eb97338678e17762dc21a6536b6d35e5bc568b7c954b978dedbd16dde08f9bbc9771828'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/hPK04GEA/versions/5xtjOn6O/dhturbo-forge-1.20.1-1.6.3.jar'
+
+[update.modrinth]
+mod-id = 'hPK04GEA'
+version = '5xtjOn6O'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'uCdwusMi'
+type = 'REQUIRED'

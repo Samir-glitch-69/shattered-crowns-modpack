@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "timestamp": 1796498976203,
   "modsCount": 77,
-  "status": "STARTED",
+  "status": "CLOSED_WITHOUT_CRASH_AFTER_JOIN",
   "mods": [
     {
       "jarName": "fmlloader-1.20.1-47.4.29.jar (modloader)",
