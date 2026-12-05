@@ -1,0 +1,45 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fml.toml"
+hash = "eb6e8b8eda9682889a83d55262ef96cf37153d58fe7f0fa5d5cb1da5d9f7dd9b"
+
+[[files]]
+file = "config/forge-client.toml"
+hash = "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
+
+[[files]]
+file = "icon.png"
+hash = "931039132a4278f56deb79b0071e363faeb9b302d427fb8a7d2c964de1d0302c"
+
+[[files]]
+file = "kubejs/server_scripts/.gitkeep"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "logs/2026-12-05-1.log.gz"
+hash = "0f090f6870f059b5bca2f7d32b4d289972c44f77480f4b57bab114423fb70756"
+
+[[files]]
+file = "logs/debug-1.log.gz"
+hash = "1a3facf4d2bd2bc4bf1198e278d7fd4117cb48916aa71209632fa7f8419e9177"
+
+[[files]]
+file = "logs/debug.log"
+hash = "a75e46af7a851c6e3a2decb07b56f291ce7338c385d459026e1151d2c3198d64"
+
+[[files]]
+file = "logs/latest.log"
+hash = "2c777755143ca47c452e950859bfc333040d2ec61260faa288e141508c47d385"
+
+[[files]]
+file = "logs/telemetry/20261205-1.json.gz"
+hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+
+[[files]]
+file = "logs/telemetry/20261205-2.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "options.txt"
+hash = "2360f115582e5d209efebf155c247b39acc1f744154230c15ef3596dbbeda4f4"
