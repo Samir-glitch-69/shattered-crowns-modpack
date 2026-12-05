@@ -1,0 +1,1 @@
+{"fileSize":36039,"lastModifiedMillis":1796498179928,"mod":{"jarName":"mixintrace-1.1.1+1.17.jar","modId":"mixintrace","name":"MixinTrace","version":"1.1.1+1.17","isLoadedByConnector":true,"mixinConfigs":["mixintrace-refmap.json","mixintrace.mixins.json"],"jarJarMods":[],"curseForgeHash":3578912789,"modrinthHash":"7fbb0130db0e427ee7180d304dfa65c46f0e3b69"}}

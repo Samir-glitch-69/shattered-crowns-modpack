@@ -1,0 +1,19 @@
+filename = 'PuzzlesLib-v8.1.36-1.20.1-Forge.jar'
+name = 'Puzzles Lib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[FORGE] [1.20.1] v8.1.36'
+
+[download]
+hash = 'd2e79bc84f0f2e75e3212ab236af08528117b213'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9130247
+project-id = 495476

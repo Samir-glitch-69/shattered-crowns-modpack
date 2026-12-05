@@ -1,0 +1,22 @@
+filename = 'structure_layout_optimizer-forge-1.0.12.jar'
+name = 'Structure Layout Optimizer'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Structure Layout Optimizer v1.0.12 (forge 1.20.1)'
+
+[download]
+hash = '0a2515c6c6109ae5caa36707e7e1806f3ad0cab0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9619239
+project-id = 1087831
+
+[[x-prismlauncher-dependencies]]
+addonId = '714059'
+type = 'REQUIRED'

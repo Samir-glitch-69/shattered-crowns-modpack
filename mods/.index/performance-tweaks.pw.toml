@@ -1,0 +1,19 @@
+filename = 'perf_tweaks-forge-1.20.1-1.4.0.jar'
+name = 'Performance Tweaks'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'perf_tweaks-forge-1.20.1-1.4.0.1'
+
+[download]
+hash = 'a6c88b991ca43422cd88badc2109081b85cf5af2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8166917
+project-id = 1194310

@@ -1,0 +1,19 @@
+filename = 'fast-ip-ping-v1.0.12-mc1.20.4-forge.jar'
+name = 'Fast IP Ping'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[forge] Fast IP Ping v1.0.12 for mc1.20.4'
+
+[download]
+hash = '64414cc4229c909af4095ab5e8a4f3762cd55185'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8905301
+project-id = 904356
