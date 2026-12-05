@@ -6,3 +6,7 @@ saves/
 resourcepacks/
 shaderpacks/
 .probe/
+options.txt
+icon.png
+usercache.json
+usernamecache.json
