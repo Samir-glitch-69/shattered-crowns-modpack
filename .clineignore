@@ -1,0 +1,9 @@
+mods/
+logs/
+crash-reports/
+saves/
+resourcepacks/
+shaderpacks/
+texturepacks/
+screenshots/
+.git/
