@@ -1,0 +1,19 @@
+filename = 'deeper_and_darker_to_cataclysm-1.2.0-forge-1.20.1.jar'
+name = 'Deeper and Darker to Cataclysm Progression'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'ddc 1.2.0 | forge | 1.20.1'
+
+[download]
+hash = 'd7ebd7b7d63c680df92e16c5962062a096c98922'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6973586
+project-id = 1207952

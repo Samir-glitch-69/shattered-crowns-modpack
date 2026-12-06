@@ -1,0 +1,964 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "false",
+			"facing": "north"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "6",
+			"plate_hidden": "false",
+			"facing": "south"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "6",
+			"plate_hidden": "false",
+			"facing": "west"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "6",
+			"plate_hidden": "true",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "1",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "2",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "3",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "4",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "5",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "true",
+			"stacks": "6",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"support": "false",
+			"stacks": "6",
+			"plate_hidden": "false",
+			"facing": "east"
+		},
+		"Name": "displaydelight:edd_plated_chorus_flower_pie"
+	}
+]

@@ -1,0 +1,1094 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "0"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "0"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "0"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "1"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "1"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "1"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "1"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "2"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "2"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "2"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "2"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "3"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "3"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "3"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "3"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "4"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "4"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "4"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "4"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "5"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "5"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "5"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "5"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "6"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "6"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "6"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "6"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "7"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "7"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "7"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "7"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "8"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "8"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "8"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "8"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "9"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "9"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "9"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "9"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "10"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "10"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "10"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "10"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "11"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "11"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "11"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "11"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "12"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "12"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "12"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "12"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "13"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "13"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "13"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "13"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "14"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "14"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "14"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "14"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "15"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "15"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "15"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "15"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "16"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "16"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "16"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "16"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "17"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "17"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "17"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "17"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "18"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "18"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "18"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "18"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "19"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "19"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "19"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "19"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "20"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "20"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "20"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "20"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "21"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "21"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "21"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "21"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "22"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "22"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "22"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "22"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "23"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "23"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "23"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "23"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "24"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "24"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "24"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "24"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "25"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "25"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "25"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "25"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "26"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "26"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "26"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "26"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "27"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "27"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "27"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "27"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "28"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "28"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "28"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "28"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "29"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "29"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "29"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "29"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "30"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "30"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "30"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "30"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "31"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "31"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "31"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "31"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "32"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "32"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "32"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "32"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "north",
+			"dry_time": "33"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "south",
+			"dry_time": "33"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "west",
+			"dry_time": "33"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"facing": "east",
+			"dry_time": "33"
+		},
+		"Name": "dragnlivestock:raw_game_jerky_hanging"
+	}
+]

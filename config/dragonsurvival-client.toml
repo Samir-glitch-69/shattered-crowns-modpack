@@ -40,7 +40,7 @@
 	#Should the player rotate their view when the dragon they are riding rotates their body?
 	rotateCameraWithDragon = true
 	#Should the body rotate with the camera when turning around.
-	rotateBodyWithCamera = true
+	rotateBodyWithCamera = false
 	#Should the armor be rendered as a layer on the dragon? Some shaders requires this to be off. Can cause some weird effects with armor when turned off.
 	armorRenderLayer = true
 	#Should other player skins be rendered?

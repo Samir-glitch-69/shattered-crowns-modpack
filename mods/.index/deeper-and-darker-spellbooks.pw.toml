@@ -1,0 +1,26 @@
+filename = 'darkermagic-1.4.0-1.20.1.jar'
+name = 'Deeper and Darker: Spellbooks'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'darkermagic-1.4.0-1.20.1-ver.b.jar'
+
+[download]
+hash = '01b93ec052af69f2f868dc91be627bf6c8525a9d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9326774
+project-id = 1432746
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '659011'
+type = 'REQUIRED'

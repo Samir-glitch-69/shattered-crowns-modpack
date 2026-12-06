@@ -1,0 +1,149 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "north",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "north",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "south",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "south",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "west",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "west",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "east",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "east",
+			"closed": "true"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "north",
+			"closed": "false"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "south",
+			"closed": "false"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "south",
+			"closed": "false"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "west",
+			"closed": "false"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "west",
+			"closed": "false"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "east",
+			"closed": "false"
+		},
+		"Name": "mcacrime:pillory"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "east",
+			"closed": "false"
+		},
+		"Name": "mcacrime:pillory"
+	}
+]

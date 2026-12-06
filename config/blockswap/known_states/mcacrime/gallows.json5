@@ -1,0 +1,221 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "lower",
+			"facing": "north"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "middle",
+			"facing": "north"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "middle",
+			"facing": "north"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "upper",
+			"facing": "north"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "upper",
+			"facing": "north"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "lower",
+			"facing": "south"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "lower",
+			"facing": "south"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "middle",
+			"facing": "south"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "middle",
+			"facing": "south"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "upper",
+			"facing": "south"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "upper",
+			"facing": "south"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "lower",
+			"facing": "west"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "lower",
+			"facing": "west"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "middle",
+			"facing": "west"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "middle",
+			"facing": "west"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "upper",
+			"facing": "west"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "upper",
+			"facing": "west"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "lower",
+			"facing": "east"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "lower",
+			"facing": "east"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "middle",
+			"facing": "east"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "middle",
+			"facing": "east"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "true",
+			"part": "upper",
+			"facing": "east"
+		},
+		"Name": "mcacrime:gallows"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"trap": "false",
+			"part": "upper",
+			"facing": "east"
+		},
+		"Name": "mcacrime:gallows"
+	}
+]
