@@ -1,0 +1,22 @@
+filename = 'chunky-autopause-1.20.1-0.0.2.jar'
+name = 'Chunky Autopause'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Alpha'
+x-prismlauncher-version-number = '1.20.1-0.0.2'
+
+[download]
+hash = 'bad9333fd0153ce2b0b827912926661a548063cf61ab9790be89d73a384cc8bc8d8d7c48db058dd3c66d6ef473c02f354097791e7a6af9d24e965715964c65ca'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/sFQLq6Xy/versions/Rl0BNZwV/chunky-autopause-1.20.1-0.0.2.jar'
+
+[update.modrinth]
+mod-id = 'sFQLq6Xy'
+version = 'Rl0BNZwV'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fALzjamp'
+type = 'REQUIRED'

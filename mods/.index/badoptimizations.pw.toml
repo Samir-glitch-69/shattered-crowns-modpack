@@ -1,0 +1,19 @@
+filename = 'BadOptimizations-3.0.1-1.20.1.jar'
+name = 'BadOptimizations'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.0.1 (1.20.1)'
+
+[download]
+hash = '959ca433a73c221422109a0dd02fd0a6ec75fd3a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9858836
+project-id = 949555

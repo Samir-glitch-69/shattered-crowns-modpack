@@ -1,0 +1,19 @@
+filename = 'legendarymonsters-2.2.4 MC 1.20.1.jar'
+name = 'Legendary Monsters'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Legendary Monsters V 2.2.4 [MC 1.20.1]'
+
+[download]
+hash = '80513118bd77ea215416e4d6657458dbf42c73e7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9301655
+project-id = 944035

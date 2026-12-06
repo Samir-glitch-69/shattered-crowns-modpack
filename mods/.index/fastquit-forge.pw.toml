@@ -1,0 +1,26 @@
+filename = 'Fastquit-3.0.2+1.20.1forge.jar'
+name = 'FastQuit-Forge'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Fastquit-3.0.2+1.20.1forge.jar'
+
+[download]
+hash = '08dfbc74313c8e2343abe6a7c6b528bc7deba781'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8795140
+project-id = 1177884
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '419286'
+type = 'REQUIRED'
