@@ -1,0 +1,19 @@
+filename = 'lithostitched-forge-1.20.1-1.4.12.jar'
+name = 'Lithostitched'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v1.4.12 ~ Forge 1.20'
+
+[download]
+hash = 'c8a23f9c1975f11a8d10110aa862251a6043db78'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9486341
+project-id = 936015

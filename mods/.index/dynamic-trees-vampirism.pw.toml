@@ -1,0 +1,19 @@
+filename = 'DynamicTreesVampirism-1.20.1-1.4.0.jar'
+name = 'Dynamic Trees - Vampirism'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'DynamicTreesVampirism-1.20.1-1.4.0.jar'
+
+[download]
+hash = '4c05a515eede29e5b4160df3b74df48200f21e11'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6336980
+project-id = 418326

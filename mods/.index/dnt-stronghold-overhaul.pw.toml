@@ -1,0 +1,19 @@
+filename = 'dungeons-and-taverns-stronghold-rework-1 [Forge].jar'
+name = 'DnT Stronghold Overhaul'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'DnT Stronghold Overhaul [Forge]'
+
+[download]
+hash = '177e6e6a872bafa93e2ea1e60c7512cc5249c373'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4785955
+project-id = 920416

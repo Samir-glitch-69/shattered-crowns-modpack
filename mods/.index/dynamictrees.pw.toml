@@ -1,0 +1,22 @@
+filename = 'DynamicTrees-1.20.1-1.4.11.jar'
+name = 'Dynamic Trees'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'DynamicTrees-1.20.1-1.4.11.jar'
+
+[download]
+hash = '54b922ba139e914484b47ddfb21d83ab91c5f376'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8227003
+project-id = 252818
+
+[[x-prismlauncher-dependencies]]
+addonId = '478155'
+type = 'OPTIONAL'

@@ -1,0 +1,869 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "1"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "1"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "1"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "2"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "2"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "2"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "2"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "3"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "3"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "3"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "3"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "4"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "4"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "4"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "4"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "5"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "5"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "5"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "5"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "6"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "6"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "6"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "6"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "7"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "7"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "7"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "7"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "8"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "8"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "8"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "8"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "9"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "9"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "9"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "9"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "10"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "10"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "10"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "10"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "11"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "11"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "11"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "11"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "12"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "12"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "12"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "12"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "13"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "13"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "13"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "13"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "14"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "14"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "14"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "14"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "15"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "15"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "15"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "15"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "16"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "16"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "16"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "16"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "17"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "17"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "17"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "17"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "18"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "18"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "18"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "18"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "19"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "19"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "19"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "19"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "20"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "20"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "20"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "20"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "21"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "21"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "21"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "21"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "22"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "22"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "22"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "22"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "23"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "23"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "23"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "23"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "true",
+			"radius": "24"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "true",
+			"radius": "24"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"transition": "false",
+			"radius": "24"
+		},
+		"Name": "dtru:silver_birch_branch"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"transition": "false",
+			"radius": "24"
+		},
+		"Name": "dtru:silver_birch_branch"
+	}
+]
