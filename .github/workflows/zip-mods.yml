@@ -1,0 +1,25 @@
+﻿name: Empaquetar mods (.jar)
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprimir .jar directos de mods
+        run: |
+          find mods -maxdepth 1 -type f -name "*.jar" | zip -@ mods-jars.zip
+          unzip -l mods-jars.zip
+      - name: Subir ZIP a release latest
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          release_name: Última versión de mods
+          files: mods-jars.zip
+          make_latest: true

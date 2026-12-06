@@ -1,0 +1,11 @@
+﻿mods/.connector/
+logs/
+crash-reports/
+saves/
+resourcepacks/
+shaderpacks/
+.probe/
+options.txt
+icon.png
+usercache.json
+usernamecache.json
