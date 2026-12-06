@@ -1,0 +1,28 @@
+name: Empaquetar mods (.jar)
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  crear-zip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Comprimir todos los .jar de mods
+        run: |
+          if [ ! -d "mods" ]; then
+            echo "No se encontró la carpeta mods"
+            exit 1
+          fi
+          # Comprime todos los .jar dentro de mods (incluyendo subcarpetas si las hubiera)
+          find mods -type f -name "*.jar" | zip -@ mods-jars.zip
+          unzip -l mods-jars.zip
+
+      - name: Subir ZIP como Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: minecraft-mods-jars
+          path: mods-jars.zip
