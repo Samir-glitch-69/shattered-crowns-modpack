@@ -1,4 +1,4 @@
-﻿name: Empaquetar mods (.jar)
+﻿name: Empaquetar mods, config y options
 
 on:
   push:
@@ -12,14 +12,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Comprimir .jar directos de mods
+
+      - name: Comprimir mods, config y options.txt
         run: |
-          find mods -maxdepth 1 -type f -name "*.jar" | zip -@ mods-jars.zip
-          unzip -l mods-jars.zip
-      - name: Subir ZIP a release latest
+          rm -f mods-pack.zip
+          args=()
+          [ -d "mods" ] && args+=("mods")
+          [ -d "config" ] && args+=("config")
+          [ -f "options.txt" ] && args+=("options.txt")
+
+          if [ ${#args[@]} -eq 0 ]; then
+            echo "No se encontraron mods, config ni options.txt para empaquetar"
+            exit 1
+          fi
+
+          zip -r mods-pack.zip "${args[@]}"
+          unzip -l mods-pack.zip
+
+      - name: Subir ZIP a release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: latest
-          release_name: Última versión de mods
-          files: mods-jars.zip
+          tag_name: v${{ github.run_number }}
+          name: Modpack Build
+          files: mods-pack.zip
           make_latest: true
