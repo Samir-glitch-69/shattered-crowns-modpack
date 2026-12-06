@@ -1,0 +1,22 @@
+filename = 'gtbcs_spell_lib-3.1.2-1.20.1.jar'
+name = "GTBC's SpellLib/API"
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'gtbcs_spell_lib-3.1.2-1.20.1'
+
+[download]
+hash = 'e834cc7090aee19c14236a0e15ab7880f3467d6a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9943903
+project-id = 1194714
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'

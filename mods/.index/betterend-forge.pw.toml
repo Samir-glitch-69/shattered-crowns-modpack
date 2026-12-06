@@ -1,0 +1,26 @@
+filename = 'BetterEnd-20.0.15-forge.jar'
+name = 'BetterEnd: Before Dawn'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'BetterEnd 20.0.15 [1.20.1]'
+
+[download]
+hash = '1de2429080630a822b6086a4b682c475720ae567'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10052498
+project-id = 1435127
+
+[[x-prismlauncher-dependencies]]
+addonId = '1435106'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1435097'
+type = 'REQUIRED'
