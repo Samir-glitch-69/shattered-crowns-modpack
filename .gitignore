@@ -1,11 +1,13 @@
-﻿mods/.connector/
+﻿# Mundos y archivos temporales de ejecución
 logs/
 crash-reports/
 saves/
-resourcepacks/
-shaderpacks/
+.cache/
+.mixin.out/
 .probe/
-options.txt
+local/
+
+# Cachés de usuario e icono
 icon.png
 usercache.json
 usernamecache.json
