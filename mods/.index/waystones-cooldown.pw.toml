@@ -1,0 +1,26 @@
+filename = 'waystonescooldown-1.1.0.jar'
+name = 'Waystones Cooldown'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'waystonescooldown-1.1.0.jar'
+
+[download]
+hash = 'bb24671875f9f21eec16124bb3a5167f49fa7a4d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7801312
+project-id = 1411142
+
+[[x-prismlauncher-dependencies]]
+addonId = '245755'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '531761'
+type = 'REQUIRED'

@@ -1,0 +1,19 @@
+filename = 'smoothloadingscreen-1.1.1-1.20.1-forge.jar'
+name = 'Smooth Loading Screen'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Smooth Loading Screen 1.1.1+1.20.1-forge'
+
+[download]
+hash = '987fc070cb6189622997a4c8205b752a265424eb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9941618
+project-id = 1789064

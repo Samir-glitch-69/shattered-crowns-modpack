@@ -1,0 +1,22 @@
+filename = 'starterkit-1.20.1-9.0.jar'
+name = 'Starter Kit'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 1.20.1-9.0 | Starter Kit'
+
+[download]
+hash = '791f97f36e17debd70f8a6ae63aa250fe9f04aa3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9259628
+project-id = 390717
+
+[[x-prismlauncher-dependencies]]
+addonId = '342584'
+type = 'REQUIRED'

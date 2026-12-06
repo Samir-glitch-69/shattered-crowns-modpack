@@ -1,0 +1,32 @@
+
+[general]
+	#Base cooldown time (in seconds).
+	#Range: 0 ~ 3600
+	baseCooldown = 60
+	#Enable cooldown increase based on teleport distance.
+	distanceScaling = true
+	#How many seconds to add per block of distance.
+	#Range: 0.001 ~ 10.0
+	setDistanceScaling = 0.04
+	#Maximum possible cooldown time (in seconds).
+	#Range: 0 ~ 86400
+	maxCooldown = 1800
+	#Keep cooldown after death.
+	cooldownPersistsOnDeath = true
+	#Radius in blocks with no cooldown (0 = disabled).
+	#Range: 0 ~ 10000000
+	teleportRadiusWithoutCooldown = 0
+	#Players in creative mode will not get a cooldown.
+	ignoreCreative = true
+
+[dimensions]
+	#Enable extra cooldown penalty based on the dimension you teleport FROM.
+	dimensionPenaltiesEnabled = true
+	#Extra cooldown when teleporting FROM a specific dimension.
+	#Format: 'dimension_id=seconds'
+	#Examples:
+	#  'minecraft:overworld=500'
+	#  'minecraft:the_nether=500'
+	#  'minecraft:the_end=500'
+	dimensionPenalties = ["minecraft:overworld=0", "minecraft:the_nether=0", "minecraft:the_end=0", "minecraft:overworld:500", "deeperdarker:otherside:500", "blue_skies:everdawn:500", "minecraft:the_nether:500", "minecraft:the_end:500", "blue_skies:everbright:500"]
+

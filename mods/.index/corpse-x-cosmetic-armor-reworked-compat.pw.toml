@@ -1,0 +1,26 @@
+filename = 'cosmeticcorpsecompat-1.20.1-Forge-4.0.1.jar'
+name = 'Corpse x Cosmetic Armor Reworked Compat'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'cosmeticcorpsecompat-1.20.1-Forge-4.0.1.jar'
+
+[download]
+hash = '138cc2174d5912b2e582cc9485d68f36579a7ca7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7891803
+project-id = 1208436
+
+[[x-prismlauncher-dependencies]]
+addonId = '316582'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '237307'
+type = 'REQUIRED'

@@ -1,0 +1,22 @@
+filename = 'clientsort-forge-3.82.2+1.20.1.jar'
+name = 'Client Sort'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v3.82.2+1.20.1-Forge'
+
+[download]
+hash = '52f41c9a835229eca32a1a893a9a42cc6cbf9497'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8978776
+project-id = 1049891
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'REQUIRED'

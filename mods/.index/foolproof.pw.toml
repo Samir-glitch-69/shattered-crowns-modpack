@@ -1,0 +1,22 @@
+filename = 'foolproof-forge-1.0.4-1.20.1.jar'
+name = 'Foolproof'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Foolproof Forge 1.0.4 for 1.20.1'
+
+[download]
+hash = 'a20b213fe0f3b9e80f7b04159bd4a8a347cd061e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7024289
+project-id = 1332365
+
+[[x-prismlauncher-dependencies]]
+addonId = '1104882'
+type = 'REQUIRED'

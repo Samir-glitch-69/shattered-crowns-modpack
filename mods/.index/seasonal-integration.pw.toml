@@ -1,0 +1,110 @@
+filename = 'Seasonal Integration-v1.5.0-Mc1.20 to 1.20.6.jar'
+name = 'Seasonal Integration'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4', '1.20.5', '1.20.6' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Seasonal Integration-v1.5.0-Mc1.20 to 1.20.6.jar'
+
+[download]
+hash = '3c0b4d08ba68ff7768c796a2b80a27af921d001f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7800837
+project-id = 1370540
+
+[[x-prismlauncher-dependencies]]
+addonId = '1288843'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1048226'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1111586'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '683174'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1003673'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '981139'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '291874'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '308777'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '365045'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '382016'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '560363'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '380548'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '362393'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1044992'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '308663'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '574622'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '417430'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '326895'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388992'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '355458'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '355589'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '536638'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '570463'
+type = 'OPTIONAL'

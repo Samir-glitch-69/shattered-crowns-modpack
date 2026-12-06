@@ -1,0 +1,19 @@
+filename = 'open-parties-and-claims-forge-1.20.1-0.34.1.jar'
+name = 'Open Parties and Claims'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'open-parties-and-claims-forge-1.20.1-0.34.1.jar'
+
+[download]
+hash = 'f4282730ca767fa75a865964df7656913e120400'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9927807
+project-id = 636608

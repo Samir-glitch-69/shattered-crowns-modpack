@@ -1,0 +1,26 @@
+filename = 'Boss Checklist - Vampirism Compatibility 1.20.1 1.0.0 Forge  NeoForge.jar'
+name = 'Boss Checklist - Vampirism Compatibility'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Boss Checklist - Vampirism Compatibility 1.20.1 1.0.0 Forge  NeoForge.jar'
+
+[download]
+hash = 'd011af56be8e844b5bbe72681076c6dc62d34a2c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7574910
+project-id = 1453761
+
+[[x-prismlauncher-dependencies]]
+addonId = '1355708'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '233029'
+type = 'REQUIRED'

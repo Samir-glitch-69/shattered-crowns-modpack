@@ -1,0 +1,19 @@
+filename = 'puffish_biome_dither-1.0.0-1.19.2-forge.jar'
+name = "Pufferfish's Biome Dither [Fabric & Forge & NeoForge]"
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.19.2', '1.19.3', '1.19.4', '1.20', '1.20.1', '1.20.2', '1.20.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'puffish_biome_dither-1.0.0-1.19.2-forge.jar'
+
+[download]
+hash = 'a7b06b88bc6e4f8434435d668f48db444ee36587'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6992309
+project-id = 1320062

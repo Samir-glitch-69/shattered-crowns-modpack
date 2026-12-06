@@ -1,0 +1,22 @@
+filename = 'followersteleporttoo-1.20.1-3.2.jar'
+name = 'Followers Teleport Too'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 1.20.1-3.2 | Followers Teleport Too'
+
+[download]
+hash = '67286117fc2b014976910a6eab0e5abedd49626c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9225327
+project-id = 682198
+
+[[x-prismlauncher-dependencies]]
+addonId = '342584'
+type = 'REQUIRED'

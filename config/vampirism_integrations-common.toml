@@ -10,3 +10,6 @@
 		#Whether sundamage should be applied to vampires in this biome or not
 		disable_sundamage_ominous_woods = true
 
+	[Compatibility.jade]
+		enable_compat_jade = true
+

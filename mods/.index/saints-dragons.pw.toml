@@ -1,0 +1,22 @@
+filename = 'saintsdragons-0.9.88+forge-1.20.1.jar'
+name = "Saint's Dragons"
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'saintsdragons-0.9.88+forge-1.20.1.jar'
+
+[download]
+hash = 'b77b6c44a7e836d3837aa0ab5d485f666b7648d3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9076919
+project-id = 1358098
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'

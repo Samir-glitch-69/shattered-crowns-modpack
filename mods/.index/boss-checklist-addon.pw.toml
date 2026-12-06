@@ -1,0 +1,22 @@
+filename = 'boss_checklist_addon-2.4.0-forge-1.20.1.jar'
+name = 'Boss Checklist Addon'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'boss_checklist_addon-2.4.0-forge-1.20.1.jar'
+
+[download]
+hash = 'a1b54c416f9bdf6e5dec531c85a6200d6d500b69'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7884589
+project-id = 1426397
+
+[[x-prismlauncher-dependencies]]
+addonId = '1355708'
+type = 'REQUIRED'
