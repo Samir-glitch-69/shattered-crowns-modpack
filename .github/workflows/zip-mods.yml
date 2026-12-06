@@ -17,12 +17,13 @@ jobs:
             echo "No se encontró la carpeta mods"
             exit 1
           fi
-          # Comprime todos los .jar dentro de mods (incluyendo subcarpetas si las hubiera)
           find mods -type f -name "*.jar" | zip -@ mods-jars.zip
           unzip -l mods-jars.zip
 
-      - name: Subir ZIP como Artifact
-        uses: actions/upload-artifact@v4
+      - name: Publicar ZIP en GitHub Release
+        uses: softprops/action-gh-release@v2
         with:
-          name: minecraft-mods-jars
-          path: mods-jars.zip
+          tag_name: latest
+          name: "Última versión de mods"
+          files: mods-jars.zip
+          prerelease: false
