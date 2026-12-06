@@ -1,0 +1,30 @@
+filename = 'ftbxaerocompat-forge-1.4.0-1.20.1.jar'
+name = "FTB Chunks x Xaero's Compat"
+side = 'client'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "[Forge] FTB Chunks x Xaero's Map Compat 1.4.0+1.20.1"
+
+[download]
+hash = '2394b133962d3c5fa8d00fd351ee54dc7716e81b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9387327
+project-id = 1357724
+
+[[x-prismlauncher-dependencies]]
+addonId = '317780'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '263420'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '314906'
+type = 'REQUIRED'

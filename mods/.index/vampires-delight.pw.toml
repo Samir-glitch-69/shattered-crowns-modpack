@@ -1,0 +1,26 @@
+filename = 'VampiresDelight-1.20.1-0.1.13c.jar'
+name = "Vampire's Delight"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'VampiresDelight-1.20.1-0.1.13c'
+
+[download]
+hash = 'a489737e57b8c260f86d661404330ce8618a9d6b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8200186
+project-id = 939092
+
+[[x-prismlauncher-dependencies]]
+addonId = '398521'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '233029'
+type = 'REQUIRED'

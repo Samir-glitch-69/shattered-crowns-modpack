@@ -1,0 +1,22 @@
+filename = 'vampiricageing-1.20.1-1.3.26.jar'
+name = 'Vampiric Ageing - A Vampirism Addon'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Vampiric Ageing 1.20.1-1.3.26'
+
+[download]
+hash = 'a7e0cbbd1c4e24bb298e39c2fd03b21b449c2282'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6125994
+project-id = 906331
+
+[[x-prismlauncher-dependencies]]
+addonId = '233029'
+type = 'REQUIRED'

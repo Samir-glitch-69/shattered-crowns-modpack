@@ -1,0 +1,35 @@
+filename = 'ftb-chunks-modded-1.20+1.1.9.jar'
+name = 'FTB Chunks - Modded Support'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'ftb-chunks-modded-1.20+1.1.9.jar'
+
+[download]
+hash = '1bc2a017122a70b043e22b5f709c9de500262542'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6391470
+project-id = 1160650
+
+[[x-prismlauncher-dependencies]]
+addonId = '314906'
+type = 'REQUIRED'
