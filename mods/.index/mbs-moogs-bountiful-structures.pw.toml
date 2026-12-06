@@ -1,0 +1,26 @@
+filename = 'MoogsBountifulStructures-universal-1.20-1.1.0.jar'
+name = "MBS - Moog's Bountiful Structures"
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4', '1.20.5', '1.20.6' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.0'
+
+[download]
+hash = 'bfa308e0626c89ad8b7fede487a792bc3b442b380d6bec2aa5977fb1d8e9a87c5feb4c3f6d8b76cb2accdeffe2ad5cb0a41c0b2f55796c66adc6447305c6c30f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Qnb1HbfK/versions/Vv7jeBZt/MoogsBountifulStructures-universal-1.20-1.1.0.jar'
+
+[update.modrinth]
+mod-id = 'Qnb1HbfK'
+version = 'Vv7jeBZt'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1oUDhxuy'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'HXF82T3G'
+type = 'REQUIRED'

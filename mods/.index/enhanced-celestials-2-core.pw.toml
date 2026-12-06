@@ -1,0 +1,26 @@
+filename = 'Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4.jar'
+name = 'Enhanced Celestials 2: Core'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Enhanced Celestials 2: Core-forge-1.0.3.4'
+
+[download]
+hash = '59d0d8ce20071ed6704a9265d2c990978bf845cd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9464220
+project-id = 1621796
+
+[[x-prismlauncher-dependencies]]
+addonId = '693313'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1203668'
+type = 'REQUIRED'

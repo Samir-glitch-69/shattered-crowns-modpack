@@ -1,0 +1,22 @@
+filename = 'lootintegrations-1.20.1-4.9.jar'
+name = 'Loot Integrations'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'lootintegrations-1.20.1-4.9.jar'
+
+[download]
+hash = '846525ef140c2e7c01cb1286265125c6f266ea3e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9579491
+project-id = 580689
+
+[[x-prismlauncher-dependencies]]
+addonId = '326652'
+type = 'REQUIRED'

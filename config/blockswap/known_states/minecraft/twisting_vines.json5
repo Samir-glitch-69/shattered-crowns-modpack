@@ -14,6 +14,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "0"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "1"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -21,6 +30,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "1"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "2"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -28,6 +46,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "2"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "3"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -35,6 +62,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "3"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "4"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -42,6 +78,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "4"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "5"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -49,6 +94,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "5"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "6"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -56,6 +110,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "6"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "7"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -63,6 +126,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "7"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "8"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -70,6 +142,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "8"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "9"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -77,6 +158,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "9"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "10"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -84,6 +174,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "10"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "11"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -91,6 +190,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "11"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "12"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -98,6 +206,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "12"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "13"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -105,6 +222,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "13"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "14"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -112,6 +238,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "14"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "15"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -119,6 +254,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "15"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "16"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -126,6 +270,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "16"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "17"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -133,6 +286,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "17"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "18"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -140,6 +302,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "18"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "19"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -147,6 +318,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "19"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "20"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -154,6 +334,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "20"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "21"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -161,6 +350,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "21"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "22"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -168,6 +366,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "22"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "23"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -175,6 +382,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "23"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
 			"age": "24"
 		},
 		"Name": "minecraft:twisting_vines"
@@ -182,6 +398,23 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"budding": "false",
+			"age": "24"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "true",
+			"age": "25"
+		},
+		"Name": "minecraft:twisting_vines"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"budding": "false",
 			"age": "25"
 		},
 		"Name": "minecraft:twisting_vines"

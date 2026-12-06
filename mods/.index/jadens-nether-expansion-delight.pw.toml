@@ -1,0 +1,26 @@
+filename = 'jadensnetherexpansiondelight-1.20.1-1.0.4a-forge.jar'
+name = "Jaden's Nether Expansion Delight"
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'jadensnetherexpansiondelight-1.20.1-1.0.4a-forge'
+
+[download]
+hash = 'de26b3c0ae6e8d6aeca99725dfeba34d5203de24'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8232967
+project-id = 1190275
+
+[[x-prismlauncher-dependencies]]
+addonId = '398521'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1111833'
+type = 'REQUIRED'

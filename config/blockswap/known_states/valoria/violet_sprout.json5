@@ -1,0 +1,189 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "1"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "2"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "3"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "4"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "5"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "6"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "7"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "8"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "9"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "10"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "11"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "12"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "13"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "14"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "15"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "16"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "17"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "18"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "19"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "20"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "21"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "22"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "23"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "24"
+		},
+		"Name": "valoria:violet_sprout"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"age": "25"
+		},
+		"Name": "valoria:violet_sprout"
+	}
+]

@@ -11,7 +11,24 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"tethered": "true",
 			"axis": "x"
+		},
+		"Name": "minecraft:bone_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"tethered": "false",
+			"axis": "x"
+		},
+		"Name": "minecraft:bone_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"tethered": "true",
+			"axis": "y"
 		},
 		"Name": "minecraft:bone_block"
 	},
@@ -21,6 +38,15 @@ to make editing this file much easier.
 	{
 		// Properties define the state of this block/fluid.
 		"Properties": {
+			"tethered": "true",
+			"axis": "z"
+		},
+		"Name": "minecraft:bone_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"tethered": "false",
 			"axis": "z"
 		},
 		"Name": "minecraft:bone_block"

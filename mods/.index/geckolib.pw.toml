@@ -1,0 +1,19 @@
+filename = 'geckolib-forge-1.20.1-4.8.6.jar'
+name = 'GeckoLib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'geckolib-forge-1.20.1-4.8.6.jar'
+
+[download]
+hash = 'ca68c29d37e658d25e4281194b2b94d980268d89'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9842853
+project-id = 388172

@@ -10,5 +10,26 @@ to make editing this file much easier.
 [
 	{
 		"Name": "minecraft:warped_wart_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"spots": "1"
+		},
+		"Name": "minecraft:warped_wart_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"spots": "2"
+		},
+		"Name": "minecraft:warped_wart_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"spots": "3"
+		},
+		"Name": "minecraft:warped_wart_block"
 	}
 ]
