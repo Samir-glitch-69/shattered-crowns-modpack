@@ -503,7 +503,7 @@ _version = 6
 				# Note:
 				# Some DH settings will be disabled and/or changed to improve 
 				# visuals when DH rendering is disabled.
-				ignoredDimensionCsv = ""
+				ignoredDimensionCsv = "minecraft:the_nether,minecraft:the_end,deeperdarker:otherside,blue_skies:everbright,blue_skies:everdawn,undergarden:undergarden"
 				#
 				# Requires a restart to change. 
 				#  
@@ -715,7 +715,7 @@ _version = 6
 		# 
 		# DISABLED 
 		# No distant terrain will be generated.
-		generatorPlan = "SURFACE_THEN_CHUNKS"
+		generatorPlan = "SURFACE_ONLY"
 		#
 		# How detailed should LODs be generated outside the vanilla render distance? 
 		# 
@@ -732,7 +732,7 @@ _version = 6
 		# but may cause server/simulation lag. 
 		# Note: unlike other modes this option DOES save generated chunks to 
 		# Minecraft's region files.
-		chunkGeneratorMode = "FEATURES"
+		chunkGeneratorMode = "PRE_EXISTING_ONLY"
 		#
 		# If the Minecraft server thread is taking too long 
 		# Distant Horizons will pause world gen to reduce server stuttering/lag.
