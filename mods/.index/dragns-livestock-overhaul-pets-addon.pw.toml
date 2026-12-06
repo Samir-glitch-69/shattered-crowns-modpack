@@ -1,0 +1,26 @@
+filename = 'DragNs_Pet_Overhaul-1.20.1-2.1.jar'
+name = "DragN's LO: Pets!"
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'DragNs_Pet_Overhaul-1.20.1-2.1.jar'
+
+[download]
+hash = '423b9c69ca3ce0c17fc0a039c6661a3e6ae6605f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8129133
+project-id = 1175609
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1131669'
+type = 'REQUIRED'

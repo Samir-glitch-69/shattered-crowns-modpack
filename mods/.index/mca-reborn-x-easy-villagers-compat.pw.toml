@@ -1,0 +1,34 @@
+filename = 'mca-ev-compat-1.20.1-1.2.3-beta.3.jar'
+name = 'MCA Reborn x Easy Villagers Compat'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mca-ev-compat-1.20.1-1.2.3-beta.3.jar'
+
+[download]
+hash = '620c7a79dc3df0df3634ec946a662c0638272847'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10025102
+project-id = 1526365
+
+[[x-prismlauncher-dependencies]]
+addonId = '457570'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '484954'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '400514'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '535291'
+type = 'REQUIRED'

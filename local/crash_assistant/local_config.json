@@ -1,5 +1,13 @@
 {
 	"shown_reasons": {
-		"MissingUnsupportedDependencies": true
+		"MissingUnsupportedDependencies": true,
+		"AzureLibAddons": true,
+		"MixinApply": true,
+		"ModuleResolution": true
+	},
+	"analysis": {
+		"jdeps": {
+			"include_nested": true
+		}
 	}
 }

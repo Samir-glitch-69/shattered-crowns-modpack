@@ -1,0 +1,30 @@
+filename = 'medievalorigins-forge-1.20.1-6.7.9.jar'
+name = 'Medieval Origins Revival'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Forge-6.7.9+1.20.1'
+
+[download]
+hash = '0877ef5a84bcadd2145fc72aa485ddbec7e3be4e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8415559
+project-id = 897171
+
+[[x-prismlauncher-dependencies]]
+addonId = '428151'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '319596'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '391943'
+type = 'REQUIRED'

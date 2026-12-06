@@ -1,0 +1,27 @@
+filename = 'feywild-1.20.1-5.6.4.jar'
+name = 'Feywild'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.2', '1.20.3', '1.20.4', '1.20.5', '1.20.6' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.20.1-5.6.4'
+
+[download]
+hash = '59426d717fc0af312e590ec7be234c2d8e9871806d510f8fe96d6ed84d272fcb8464d031ac744bde5af1dc36f9f7015029484f1059a29c372e45c389e49f599f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BCfFCoTU/versions/7xwPikqU/feywild-1.20.1-5.6.4.jar'
+
+[update.modrinth]
+mod-id = 'BCfFCoTU'
+version = '7xwPikqU'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nU0bVIaL'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'C3F7F9TB'
+type = 'REQUIRED'
+version = '1tzhMtnR'

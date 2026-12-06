@@ -1,0 +1,38 @@
+filename = 'mcacrime-0.9.0.jar'
+name = 'MCA: Crime'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'MCA: Crime 0.9.0 (Forge 1.20.1)'
+
+[download]
+hash = 'b0ee40166534f0f830a87e56b047fd61290805be'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10068739
+project-id = 1673888
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1656551'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '535291'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1467684'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1579993'
+type = 'OPTIONAL'

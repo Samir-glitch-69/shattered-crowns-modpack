@@ -1,0 +1,46 @@
+filename = 'mca-vamp-compat-1.20.1-1.3.4-beta.4.jar'
+name = 'MCA Reborn x Vampirism Compat'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mca-vamp-compat-1.20.1-1.3.4-beta.4.jar'
+
+[download]
+hash = '512ddc931350eaf2ac90b8d37f02837a58932800'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10026987
+project-id = 1539905
+
+[[x-prismlauncher-dependencies]]
+addonId = '417851'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '535291'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '282433'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1526365'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '233029'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '457570'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '400514'
+type = 'OPTIONAL'

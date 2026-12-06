@@ -1,0 +1,13 @@
+
+[rendering]
+	#Renders real MCA villager models on Easy Villagers items, inventory previews and block previews.
+	renderMcaVillagers = true
+	#Falls back to Easy Villagers' default renderer if MCA preview rendering fails.
+	fallbackToVanillaRenderOnError = true
+
+[debug]
+	#Shows MCA saved-data debug lines on Easy Villagers villager item tooltips while holding Shift.
+	showDebugTooltip = false
+	#Enables additional client-side rendering debug logs.
+	enableRenderDebugLogs = false
+

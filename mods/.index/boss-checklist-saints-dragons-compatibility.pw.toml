@@ -1,0 +1,26 @@
+filename = "Boss Checklist - Saint's Dragons Compatibility 1.20.1 1.0.0 Forge & NeoForge.jar"
+name = "Boss Checklist - Saint's Dragons Compatibility"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '092fc51a64db6be34ed54bde25311bfe522fe3d7e73d9af34b03356b2ce41f3c75e672caf544399ec2d89e59ae9a3e3e6553b153f131800a8d189e29b33250d3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/DvyXk4cc/versions/WVSs9p9C/Boss Checklist - Saint%27s Dragons Compatibility 1.20.1 1.0.0 Forge %26 NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'DvyXk4cc'
+version = 'WVSs9p9C'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'z1Dv56jq'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'rjcsjwEU'
+type = 'REQUIRED'

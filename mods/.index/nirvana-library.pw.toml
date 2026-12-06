@@ -1,0 +1,26 @@
+filename = 'Nirvana Lib-forge-1.20.1-2.2.0.jar'
+name = 'Nirvana Library'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Nirvana Lib-forge-1.20.1-2.2.0.jar'
+
+[download]
+hash = 'e1956acfadbc0f8f2c2dfb433332714b4f4d57cf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7986008
+project-id = 1164411
+
+[[x-prismlauncher-dependencies]]
+addonId = '806044'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1005914'
+type = 'REQUIRED'

@@ -1,0 +1,38 @@
+filename = 'MCA-FemaleGenderModV0.1.8-forge-1.20.1-mca7.7.1.jar'
+name = 'MCA: Female Gender Physics'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'MCA7.7.1-forge-1.20.1-V0.1.8.jar'
+
+[download]
+hash = 'b2097074fca831dbd2c761e17dceb85b48a2874d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9434462
+project-id = 1710127
+
+[[x-prismlauncher-dependencies]]
+addonId = '333287'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '535291'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1464195'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '403422'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '456319'
+type = 'OPTIONAL'

@@ -1,0 +1,4 @@
+[21:17:17] [WARN] [FabricLoader/Resolution]: Mod resolution failed
+[21:17:17] [INFO] [FabricLoader/Resolution]: Immediate reason: [HARD_DEP_NO_CANDIDATE originfur 1.0.8-dev {depends azurelib @ [*]}, ROOT_FORCELOAD_SINGLE originfur 1.0.8-dev]
+[21:17:17] [INFO] [FabricLoader/Resolution]: Reason: [HARD_DEP originfur 1.0.8-dev {depends azurelib @ [*]}]
+[21:17:17] [INFO] [FabricLoader/Resolution]: Fix: add [add:azurelib 1 ([(-∞,∞)])], remove [], replace []

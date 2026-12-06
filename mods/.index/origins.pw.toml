@@ -1,0 +1,30 @@
+filename = 'Origins-1.10.2+mc.1.20.x.jar'
+name = 'Origins (Fabric)'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.20.1: Origins 1.10.2 [Forge]'
+
+[download]
+hash = 'aeb2b6e0d69b7ceee9971c90fcf9aa6713a3c298'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7149659
+project-id = 391943
+
+[[x-prismlauncher-dependencies]]
+addonId = '889079'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '890127'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '913445'
+type = 'REQUIRED'

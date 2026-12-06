@@ -1,0 +1,22 @@
+filename = 'minecraft-comes-alive-7.7.3-1.20.1-universal.jar'
+name = 'MCA Reborn [Fabric/Forge]'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Universal 1.20.1] MCA Reborn - 7.7.3'
+
+[download]
+hash = '758ab0a8040e69a71c28ff81c302800faa12d2b4'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9963464
+project-id = 535291
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'OPTIONAL'

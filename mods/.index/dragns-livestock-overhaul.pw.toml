@@ -1,0 +1,30 @@
+filename = 'DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar'
+name = "DragN's Livestock Overhaul!"
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar'
+
+[download]
+hash = '0798fed9b7373f610a94a6abc9e65fb324beae48'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8728287
+project-id = 1131669
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306770'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1455983'
+type = 'OPTIONAL'

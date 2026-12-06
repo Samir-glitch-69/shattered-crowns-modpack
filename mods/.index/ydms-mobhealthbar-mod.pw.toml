@@ -1,0 +1,19 @@
+filename = 'mobhealthbar-forge-1.20.x-2.3.0.jar'
+name = "YDM's MobHealthBar"
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Forge 1.20.x - v2.3.0'
+
+[download]
+hash = 'ced8ae0775e0bb079bae13b761c0e7ad33090f33'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4818965
+project-id = 559894

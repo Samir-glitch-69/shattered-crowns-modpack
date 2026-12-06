@@ -1,0 +1,19 @@
+filename = 'vampire_spells_addon-forge-1.20.1-0.0.10.jar'
+name = "Vampirism Iron's Spells Compatibility"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'vampire_spells_addon-forge-1.20.1-0.0.10.jar'
+
+[download]
+hash = '2a0f3a8fd8bc3273201998991cfaeedf6e8e1175'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9226168
+project-id = 1350048

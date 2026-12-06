@@ -1,0 +1,22 @@
+filename = 'mca-se-1.20.1-v1.0.1.jar'
+name = 'MCA Social Expansion'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mca-se-1.20.1-v1.0.1.jar'
+
+[download]
+hash = '5e90fe1a1c20cd48f7ad50f5d9e6462c64db1802'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9728931
+project-id = 1471285
+
+[[x-prismlauncher-dependencies]]
+addonId = '535291'
+type = 'REQUIRED'

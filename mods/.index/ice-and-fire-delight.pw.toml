@@ -1,0 +1,38 @@
+filename = 'ice_and_fire_delight-forge-1.20.1-0.2.6.jar'
+name = 'Ice and Fire Delight'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'v0.2.6 BETA | Forge 1.20.1'
+
+[download]
+hash = '6a514b5e05b5de89b8d7a3e4a461686d52974b77'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9713792
+project-id = 1002304
+
+[[x-prismlauncher-dependencies]]
+addonId = '532286'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '264231'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1330036'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '398521'
+type = 'REQUIRED'

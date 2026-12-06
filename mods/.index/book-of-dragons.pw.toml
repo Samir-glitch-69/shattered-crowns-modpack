@@ -1,0 +1,23 @@
+filename = 'bookofdragons-1.4.2-1.20.1.jar'
+name = 'Book of Dragons'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.4.2-1.20.1'
+
+[download]
+hash = '47e1e70a084b21a2b25da1ae951b1edd5a4c7a977b97d42515f4373fd5b91bd65d72a9fdf77695c9e9cde4542ff909865328999f567a6b3c6ff5881bdd955301'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fJee0CPJ/versions/uJpUGHKB/bookofdragons-1.4.2-1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'fJee0CPJ'
+version = 'uJpUGHKB'
+
+[[x-prismlauncher-dependencies]]
+addonId = '94WRYNtT'
+type = 'REQUIRED'
+version = 'jSD5oqK8'

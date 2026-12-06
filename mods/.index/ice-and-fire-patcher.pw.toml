@@ -1,0 +1,22 @@
+filename = 'iaf_patcher-2.0-beta.1-1.20.1.jar'
+name = 'Ice And Fire Patcher'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'IceAndFire Patcher 2.0-beta.1 for 1.20.1 Forge'
+
+[download]
+hash = '9017ac0b02b487b9fc81b53ed34a120d95abb96a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9585583
+project-id = 1066111
+
+[[x-prismlauncher-dependencies]]
+addonId = '264231'
+type = 'REQUIRED'

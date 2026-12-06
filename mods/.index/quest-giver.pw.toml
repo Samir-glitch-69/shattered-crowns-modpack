@@ -1,0 +1,19 @@
+filename = 'quest_giver-1.20.1-1.5.3.jar'
+name = 'Quest Giver'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '1.20.1-1.5.3'
+
+[download]
+hash = '68320ef221957bbe55cdd03cc5be2c89322b46fb8be25423ee635ca0a6a9e7f3b79f8b9be9454e827600528655f1ddbf9c4a198d3aa781e1cf5c31ab95280f88'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/C3F7F9TB/versions/1tzhMtnR/quest_giver-1.20.1-1.5.3.jar'
+
+[update.modrinth]
+mod-id = 'C3F7F9TB'
+version = '1tzhMtnR'

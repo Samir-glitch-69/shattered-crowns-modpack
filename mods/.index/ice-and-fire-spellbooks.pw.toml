@@ -1,0 +1,30 @@
+filename = 'ice_and_fire_spellbooks-2.3.2-1.20.1.jar'
+name = 'Ice and Fire: Spellbooks'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'ice_and_fire_spellbooks-2.3.2-1.20.1.jar'
+
+[download]
+hash = '3378ec381d824c6a153f265a825e056819801eb4'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7413433
+project-id = 977855
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '264231'
+type = 'REQUIRED'

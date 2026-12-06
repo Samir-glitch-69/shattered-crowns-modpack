@@ -1,0 +1,22 @@
+filename = 'OctoLib-FORGE-0.5.0.2-1.20.1.jar'
+name = 'ShatterLib | OctoLib'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'OctoLib-FORGE-0.5.0.2+1.20.1.jar'
+
+[download]
+hash = 'e963794076d2799db02eb91c4d61278ae8d4f179'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9588804
+project-id = 916747
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'

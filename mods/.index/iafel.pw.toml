@@ -1,0 +1,22 @@
+filename = 'iafel-forge-1.20.1-1.0.1.jar'
+name = 'IaF EffectsLib'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v.1.0.1 | Forge 1.20.1'
+
+[download]
+hash = 'b2d13d78972f94d435ef3a72a3c0d896dd6befb0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9190832
+project-id = 1330036
+
+[[x-prismlauncher-dependencies]]
+addonId = '264231'
+type = 'REQUIRED'

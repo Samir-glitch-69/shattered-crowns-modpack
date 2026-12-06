@@ -1,4 +1,4 @@
-filename = 'kotlinforforge-4.12.0-all.jar'
+filename = 'kotlinforforge-4.13.0-all.jar'
 name = 'Kotlin for Forge'
 side = 'both'
 x-prismlauncher-dependencies = []
@@ -6,14 +6,14 @@ x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.19.3', '1.19.4', '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '4.12.0'
+x-prismlauncher-version-number = 'Kotlin for Forge 4.13.0'
 
 [download]
-hash = '767f40030ed4b370a3838fa65ae1b79974f31979342fff7cc834a0d5f39eb28612642519352ff2a1dd5226ce1f745f8b3156ee3625ffde01219137d064c1ee40'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar'
+hash = 'f751c96d858698ddf944cdf45badd0065ddf7e8d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
 
-[update.modrinth]
-mod-id = 'ordsPcFz'
-version = 'Zsh14XeQ'
+[update.curseforge]
+file-id = 9695363
+project-id = 351264

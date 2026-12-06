@@ -1,0 +1,26 @@
+filename = 'Icarae-Origin-Forge-1.2.0.jar'
+name = 'Icarae Origin'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2.0+Forge'
+
+[download]
+hash = '2d8d0b06dd26b1e485bbfaab44535ce59cedb2e6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7613580
+project-id = 1001139
+
+[[x-prismlauncher-dependencies]]
+addonId = '428151'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '474438'
+type = 'REQUIRED'

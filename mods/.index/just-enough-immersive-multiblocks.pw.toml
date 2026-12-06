@@ -1,0 +1,26 @@
+filename = 'jeimultiblocks-1.20.1-1.0.6.jar'
+name = 'Just Enough Immersive Multiblocks'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'jeimultiblocks-1.20.1-1.0.6.jar'
+
+[download]
+hash = 'e1aea2a60db221bbf2c2dc476b8969501186f48a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7131221
+project-id = 634571
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '231951'
+type = 'REQUIRED'

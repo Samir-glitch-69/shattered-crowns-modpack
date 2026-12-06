@@ -1,0 +1,22 @@
+filename = 'craftedcore-5.8.3.jar'
+name = 'CraftedCore'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.20.1-forge-5.8.3'
+
+[download]
+hash = '9306b0947834e52b3027bba65aa8e28ec5aea78a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9372811
+project-id = 923377
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'OPTIONAL'
