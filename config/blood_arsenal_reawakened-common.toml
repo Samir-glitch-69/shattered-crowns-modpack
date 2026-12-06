@@ -1,0 +1,359 @@
+
+[weapons]
+	#Range: 0 ~ 2048
+	executioner_bonus_damage = 10
+	#Range: -4.0 ~ 4.0
+	executioner_attack_speed = -3.1
+	#Range: 1 ~ 64
+	executioner_marks_for_verdict = 5
+	#Range: 1 ~ 600
+	executioner_mark_seconds = 10
+	#Range: 0.0 ~ 10000.0
+	guillotine_base_damage = 10.0
+	#Range: 0.0 ~ 10.0
+	guillotine_missing_health_fraction = 0.35
+	#Range: 0.0 ~ 10.0
+	guillotine_called_bonus_per_mark = 0.2
+	#Range: 0.0 ~ 100000.0
+	guillotine_boss_max_health = 100.0
+	#Range: 0.0 ~ 100000.0
+	guillotine_boss_missing_health_cap = 40.0
+	#Range: 0.0 ~ 1000.0
+	guillotine_call_health_cost = 4.0
+	#In ticks (20 ticks = 1 second).
+	#Range: 0 ~ 72000
+	guillotine_call_cooldown = 200
+	#Range: 1.0 ~ 128.0
+	guillotine_call_range = 24.0
+	#Range: > 0
+	guillotine_kill_lp = 500
+	#Range: 0 ~ 2048
+	scythe_bonus_damage = 6
+	#Range: -4.0 ~ 4.0
+	scythe_attack_speed = -2.2
+	#Range: 0.0 ~ 10.0
+	scythe_cleave_damage_fraction = 0.6
+	#Range: 0.5 ~ 16.0
+	scythe_cleave_range = 3.5
+	#Range: 1 ~ 600
+	bleed_seconds = 5
+	#Range: 1 ~ 10
+	bleed_max_stacks = 3
+	#Range: > 0
+	harvest_orb_lp = 150
+	#Range: 0.0 ~ 1000.0
+	harvest_orb_heal = 1.0
+	#Range: 0.0 ~ 10000.0
+	vortex_pulse_damage = 3.0
+	#Range: 1.0 ~ 32.0
+	vortex_radius = 5.0
+	#Range: 0.0 ~ 1000.0
+	vortex_health_per_second = 1.0
+	#Range: 10 ~ 1200
+	vortex_max_ticks = 80
+	#In ticks (20 ticks = 1 second).
+	#Range: 0 ~ 72000
+	vortex_cooldown = 100
+
+#Effect levels: 0 = off, 1 = I, 2 = II ...
+[sigils]
+	#Range: > 0
+	divinity_activation_lp = 1000000
+	#LP per tick, paid once per second (x 20).
+	#Range: > 0
+	divinity_upkeep_per_tick = 3500
+	#Extra LP per point of damage absorbed. 0 = none.
+	#Range: > 0
+	divinity_lp_per_damage_absorbed = 0
+	#A single hit above this value is not absorbed at all.
+	#Range: 0.0 ~ 1000000.0
+	divinity_max_absorbed_per_hit = 1000.0
+	#5 or higher makes you immune to most damage.
+	#Range: 0 ~ 10
+	divinity_resistance_level = 5
+	#Range: 0 ~ 10
+	divinity_regeneration_level = 2
+	divinity_keeps_you_fed = true
+	#Range: > 0
+	flight_lp_per_tick = 20
+	#Range: > 0
+	flight_minimum_lp_to_activate = 100
+	#Cost = base x level^2
+	#Range: > 0
+	lightning_base_cost = 500
+	#Range: 1 ~ 10
+	lightning_max_level = 5
+	#LP cost.
+	#Range: > 0
+	bloodmoon_time_change = 5000
+	#In ticks (20 ticks = 1 second).
+	#Range: 0 ~ 72000
+	bloodmoon_cooldown = 100
+	#Range: 1.0 ~ 100000.0
+	divinity_burst_charge = 40.0
+	#Range: 0.0 ~ 10000.0
+	divinity_burst_damage = 10.0
+	#Range: > 0
+	bloodmoon_kill_lp = 50
+	#Range: 0.0 ~ 1.0
+	bloodmoon_extra_spawn_chance = 0.5
+	#Range: > 0
+	flight_dash_lp = 200
+	#Range: 1 ~ 100
+	flight_sprint_cost_multiplier = 3
+	#Range: 1 ~ 64
+	lightning_chain_range = 7
+	#Range: 0.0 ~ 10000.0
+	lightning_chain_damage = 6.0
+	#Range: 0 ~ 600
+	ender_echo_seconds = 4
+	#Range: 1 ~ 1200
+	decayed_channel_ticks = 60
+	#Range: 0 ~ 72000
+	bloodlust_kill_extend_ticks = 60
+	#Range: > 0
+	decayed_blood_save = 5000
+	#Range: > 0
+	decayed_blood_teleport = 5000
+	#Range: > 0
+	ender_teleport = 250
+	#Range: > 0
+	ender_chest = 100
+	#Range: 1.0 ~ 256.0
+	ender_range = 64.0
+	#Range: > 0
+	bloodlust_activation_lp = 100000
+	#Range: 1 ~ 720000
+	bloodlust_duration_ticks = 3600
+	#Range: 0 ~ 720000
+	bloodlust_crash_ticks = 1200
+	#Range: 0 ~ 720000
+	bloodlust_cooldown_ticks = 36000
+	#Range: 0 ~ 10
+	bloodlust_strength = 3
+	#5 or higher makes you immune to most damage.
+	#Range: 0 ~ 10
+	bloodlust_resistance_level = 3
+	#Range: 0 ~ 10
+	bloodlust_regeneration_level = 3
+	#Range: 0 ~ 10
+	bloodlust_speed_level = 3
+	#Range: 0 ~ 10
+	bloodlust_jump_level = 2
+	bloodlust_saturation = true
+	#Range: 0 ~ 10
+	bloodlust_weakness_level = 3
+	#Range: 0 ~ 10
+	bloodlust_slowness_level = 3
+	#Range: 0 ~ 10
+	bloodlust_mining_fatigue_level = 3
+
+[hearts]
+	#Health per heart eaten. 2.0 = one heart.
+	#Range: 0.0 ~ 100.0
+	health_per_heart = 2.0
+	#Damage for eating a heart past the limit. 0 = off.
+	#Range: 0 ~ 1000
+	overeat_damage = 10
+	#Range: 0 ~ 1000
+	crimson_max_uses = 5
+	#Range: 0 ~ 1000
+	sanguine_max_uses = 3
+	#Range: 0 ~ 1000
+	ascension_max_uses = 2
+	#Range: 0.0 ~ 1.0
+	sanguine_lifesteal_per_heart = 0.02
+	#Range: 1 ~ 86400
+	ascension_shield_cooldown_seconds = 120
+	#Range: 0.0 ~ 1000.0
+	ascension_shield_damage = 10.0
+	#Range: > 0
+	crimson_rite_lp = 50000
+	#Range: 0 ~ 18
+	crimson_rite_max_misses = 5
+	#Range: 0.0 ~ 100.0
+	crimson_rite_miss_damage = 3.0
+	#Range: > 0
+	sanguine_rite_lp = 200000
+	#Range: 20 ~ 72000
+	sanguine_rite_ticks = 160
+	#Range: 5 ~ 3600
+	sanguine_thief_seconds = 60
+	#Range: 1.0 ~ 10000.0
+	sanguine_thief_health = 40.0
+	#Range: > 0
+	ascension_rite_lp = 750000
+	#Range: 1 ~ 64
+	ascension_rite_charges = 7
+	#Range: 1 ~ 256
+	ascension_rite_max_strikes = 16
+	#Range: 0.0 ~ 100.0
+	ascension_rite_strike_damage = 3.0
+
+[forges]
+	#Range: 1 ~ 64
+	abyssal_forge_strikes = 7
+	#In ticks (20 ticks = 1 second).
+	#Range: 20 ~ 72000
+	abyssal_forge_thrall_interval = 120
+	#Range: 1 ~ 32
+	ascendant_forge_rings = 8
+	#Range: 10 ~ 3600
+	ascendant_forge_seconds = 75
+
+[bosses]
+	#Range: 1.0 ~ 100000.0
+	risen_devil_max_health = 1000.0
+	#Range: 0.0 ~ 10000.0
+	risen_devil_damage = 16.0
+	#Range: 0.0 ~ 10000.0
+	risen_devil_slam_damage = 10.0
+	#Range: 0.0 ~ 10000.0
+	risen_devil_nova_damage = 13.0
+	#Range: 0 ~ 64
+	risen_devil_max_minions = 6
+	#Range: 0.0 ~ 1000.0
+	risen_devil_blood_orb_damage = 8.0
+	#Range: 0.0 ~ 1000.0
+	risen_devil_geyser_damage = 10.0
+	#Range: 0.0 ~ 1000.0
+	risen_devil_tide_damage = 5.0
+	#Share of max health per obelisk. 0.004 = 0.4%.
+	#Range: 0.0 ~ 1.0
+	risen_devil_obelisk_heal_per_second = 0.004
+	#Range: 1.0 ~ 100000.0
+	fallen_seraph_max_health = 900.0
+	#Range: 0.0 ~ 10000.0
+	fallen_angel_damage = 14.0
+	#Range: 0.0 ~ 10000.0
+	fallen_angel_smite_damage = 9.0
+	#Range: 0.0 ~ 10000.0
+	fallen_angel_burst_damage = 11.0
+	#Range: 0.0 ~ 10000.0
+	fallen_angel_judgment_damage = 12.0
+	#Range: 0 ~ 64
+	fallen_seraph_max_minions = 6
+	#Range: 0.0 ~ 1000.0
+	fallen_seraph_halo_damage = 8.0
+	#Range: 0.0 ~ 1000.0
+	fallen_seraph_flash_damage = 6.0
+	#Range: 20 ~ 1200
+	fallen_seraph_stun_ticks = 120
+	#Remove the boss's summoned minions when it dies.
+	minions_despawn_on_death = true
+	#Range: 0 ~ 100000
+	boss_xp_reward = 100
+
+[light_choir]
+	#Range: 0.0 ~ 1000.0
+	lumen_wisp_beam_damage = 5.0
+	#Range: 0.0 ~ 1.0
+	white_day_spawn_chance = 0.25
+	#Range: 0 ~ 200
+	white_day_local_monster_cap = 6
+	#Range: > 0
+	purification_burst_lp = 1000
+	#Range: 0.0 ~ 1000.0
+	purification_burst_damage = 4.0
+
+[drops]
+	#Range: 0 ~ 64
+	boss_essence_count = 1
+	drop_resurrection_fruit = true
+
+[rituals]
+	#LP paid once when the ritual starts.
+	#Range: > 0
+	apotheosis_total_lp = 1000000
+	#Range: 1 ~ 256
+	soul_forge_souls = 12
+	#Range: 10 ~ 3600
+	soul_forge_seconds = 120
+	#Range: 1.0 ~ 100000.0
+	unmade_max_health = 500.0
+	#Range: 0.0 ~ 10000.0
+	unmade_attack_damage = 10.0
+	#Range: 1.0 ~ 100000.0
+	unmade_final_max_health = 400.0
+	#Range: > 0
+	soul_anchor_revive_lp = 200000
+	#Destroy the Soul Anchor after it saves you.
+	soul_anchor_consumed_on_use = true
+	#How often rituals look for their offerings. In ticks (20 ticks = 1 second).
+	#Range: 1 ~ 200
+	ritual_scan_interval = 10
+	#Range: > 0
+	crimson_well_lp = 50000
+	#Range: 1 ~ 10000
+	crimson_well_blood_needed = 100
+	#Range: 0 ~ 64
+	crimson_well_max_thralls = 5
+	#Range: > 0
+	sky_ladder_lp = 50000
+	#Range: 100 ~ 72000
+	sky_ladder_trial_ticks = 600
+	#Range: 0.0 ~ 1000.0
+	sky_ladder_smite_damage = 4.0
+
+[sleeper]
+	#Range: 30 ~ 3600
+	sleeper_awaken_seconds = 240
+	#Range: 1.0 ~ 100000.0
+	sleeper_seal_max_health = 120.0
+	#Range: 0.0 ~ 1000.0
+	sleeper_slam_damage = 10.0
+	#Range: 0.0 ~ 1000.0
+	sleeper_beam_damage = 5.0
+	#Range: 1.0 ~ 100000.0
+	sleeper_shade_health = 30.0
+	#Range: 0.0 ~ 1000.0
+	sleeper_shade_damage = 6.0
+	#Range: 0 ~ 86400
+	sleeper_cooldown_seconds = 300
+	#Range: > 0
+	star_eye_lp = 1000
+	#Range: 1 ~ 100000
+	eclipse_pillar_health = 100
+	#Range: 1.0 ~ 100000.0
+	eclipse_seraph_health = 40.0
+	#Range: 0.0 ~ 1000.0
+	eclipse_seraph_damage = 5.0
+
+#Effect levels: 0 = off, 1 = I, 2 = II ...
+[armor]
+	helmet_night_vision = true
+	#Range: 0 ~ 10
+	chestplate_haste_level = 2
+	#Range: 0 ~ 10
+	leggings_speed_level = 2
+	#Range: 0 ~ 10
+	full_set_strength_level = 1
+	#Range: 0 ~ 10
+	full_set_regeneration_level = 1
+	#Range: 0 ~ 10
+	full_set_resistance_level = 0
+	full_set_fire_resistance = true
+	full_set_saturation = true
+	full_set_water_breathing = true
+	full_set_negates_fall_damage = true
+	#SET = max health becomes the value, ADD = adds the value, NONE = no change.
+	#Allowed Values: NONE, ADD, SET
+	full_set_health_mode = "SET"
+	#2.0 = one heart.
+	#Range: 1.0 ~ 1024.0
+	full_set_health_value = 4.0
+	#How often the boots freeze water. In ticks (20 ticks = 1 second).
+	#Range: 1 ~ 200
+	boots_frost_walker_interval = 10
+	white_day_burns_blood_armor = true
+	#Range: 0.0 ~ 100.0
+	white_day_burn_damage_per_piece = 0.5
+	#Range: 0.0 ~ 1.0
+	blood_price_damage_per_heart = 0.02
+	#Range: 0.0 ~ 10.0
+	blood_price_max_damage_bonus = 1.0
+	#Range: 0.0 ~ 1.0
+	full_set_lifesteal = 0.1
+	#Range: 0.0 ~ 1024.0
+	full_set_lifesteal_max_per_hit = 4.0
+

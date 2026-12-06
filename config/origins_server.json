@@ -74,7 +74,9 @@
       "medievalorigins:high_elf/extrusive_movement": true,
       "medievalorigins:high_elf/blazenbreath": true,
       "medievalorigins:high_elf/blazenbreath_weak": true,
-      "medievalorigins:high_elf/void_warp": true
+      "medievalorigins:high_elf/void_warp": true,
+      "medievalorigins:high_elf/mana_irons_ars": true,
+      "medievalorigins:high_elf/mana_ars": true
     },
     "medievalorigins:plague_victim": {
       "enabled": true,

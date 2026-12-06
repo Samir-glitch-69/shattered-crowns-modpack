@@ -1,0 +1,9507 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "north",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "south",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "west",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "east",
+			"active": "true"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "north",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "south",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "west",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "true",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "0",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "1",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "2",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "3",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "4",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "5",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "6",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "7",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "8",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "9",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "10",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "11",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "12",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "13",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "14",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "15",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "16",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "17",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "18",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "19",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "20",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "21",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "22",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "23",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "24",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "25",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "true",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"lit": "false",
+			"letter": "26",
+			"guessed": "false",
+			"facing": "east",
+			"active": "false"
+		},
+		"Name": "netherman:altar"
+	}
+]

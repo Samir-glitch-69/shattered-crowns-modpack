@@ -1,0 +1,437 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "north",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "north",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "north",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "north",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "east",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "east",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "east",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "east",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "south",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "south",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "south",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "south",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "west",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "west",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "west",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "west",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "up",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "up",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "up",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "up",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "down",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "down",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "down",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "down",
+			"closing": "true"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "north",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "north",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "north",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "east",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "east",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "east",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "east",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "south",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "south",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "south",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "south",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "west",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "west",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "west",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "west",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "up",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "up",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "up",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "up",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "0",
+			"facing": "down",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "1",
+			"facing": "down",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "2",
+			"facing": "down",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"stage": "3",
+			"facing": "down",
+			"closing": "false"
+		},
+		"Name": "netherman:crimson_web"
+	}
+]

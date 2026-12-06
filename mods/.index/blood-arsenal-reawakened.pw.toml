@@ -1,0 +1,22 @@
+filename = 'BloodArsenalReawakened-forge-1.20.1-2.0.1-cor.14.jar'
+name = 'Blood Arsenal Reawakened'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'BloodArsenalReawakened 2.0.1'
+
+[download]
+hash = 'a983250eafaa78f563145012736a400ffbd29f4a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9854742
+project-id = 1285275
+
+[[x-prismlauncher-dependencies]]
+addonId = '224791'
+type = 'REQUIRED'
