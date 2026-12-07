@@ -28,5 +28,5 @@
 	#  'minecraft:overworld=500'
 	#  'minecraft:the_nether=500'
 	#  'minecraft:the_end=500'
-	dimensionPenalties = ["minecraft:overworld=0", "minecraft:the_nether=0", "minecraft:the_end=0", "minecraft:overworld:500", "blue_skies:everbright:500", "minecraft:the_end:500", "theabyss:spectral_world:500", "spiral_abyss:spiral_abyss:500", "theabyss:the_abyss:500", "deeperdarker:otherside:500", "minecraft:the_nether:500", "the_deep_void:deep_void:500", "undergarden:undergarden:500", "theabyss:pocket_dimension:500", "the_deep_void:the_pit:500", "theabyss:frost_world:500", "blue_skies:everdawn:500"]
+	dimensionPenalties = ["minecraft:overworld=0", "minecraft:the_nether=0", "minecraft:the_end=0"]
 

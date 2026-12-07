@@ -1,0 +1,2 @@
+caveModeType:1
+dimensionTypeId:the_deep_void:deep_void

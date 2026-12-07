@@ -680,8 +680,8 @@ _version = 6
 				floatTest = "0.42069"
 				stringTest = "Test input box"
 				listTest = ["option 1", "option 2", "option 3"]
-				mapTest = "{}"
 				linkableTest = 420
+				mapTest = {}
 
 	[common.worldGenerator]
 		#
@@ -927,7 +927,7 @@ _version = 6
 			#
 			# If enabled, a chat message will be displayed when a potentially problematic 
 			# mod is installed alongside DH.
-			showModCompatibilityWarningsOnStartup = true
+			showModCompatibilityWarningsOnStartup = false
 			#
 			# If enabled, a message will be logged if the garbage 
 			# collector Java is currently using is known 
