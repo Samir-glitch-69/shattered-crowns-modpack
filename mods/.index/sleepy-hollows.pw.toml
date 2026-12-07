@@ -1,0 +1,30 @@
+filename = 'sleepy_hollows-forge-1.0.2.jar'
+name = 'Sleepy Hollows'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'sleepy_hollows-forge-1.0.2.jar'
+
+[download]
+hash = 'f0f58f900dedbb643a7c5c3d9854c8c2f8a1d72b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5897782
+project-id = 1124163
+
+[[x-prismlauncher-dependencies]]
+addonId = '565956'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '563928'
+type = 'REQUIRED'

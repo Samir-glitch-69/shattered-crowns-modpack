@@ -1,0 +1,19 @@
+filename = 'DungeonsAriseSevenSeas-1.20.x-1.0.2-forge.jar'
+name = 'When Dungeons Arise - Seven Seas'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[FORGE] DungeonsAriseSevenSeas-1.20.x-1.0.2-forge'
+
+[download]
+hash = '0390b912cc5534bbe0f01853337d777453ca08de'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4981380
+project-id = 953637

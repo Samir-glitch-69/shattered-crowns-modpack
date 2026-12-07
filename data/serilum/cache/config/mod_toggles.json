@@ -1,6 +1,7 @@
 {
 	"followersteleporttoo": {
-		"collective_list": true
+		"collective_list": true,
+		"mod_config": true
 	},
 	"starterkit": {
 		"collective_list": true,

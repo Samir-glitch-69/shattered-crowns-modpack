@@ -1,0 +1,604 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "none",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "none",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "none",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "none",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "none",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "none",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "north",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "north",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "north",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "north",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "north",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "north",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "east",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "east",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "east",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "east",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "east",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "east",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "south",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "south",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "south",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "south",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "south",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "south",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "west",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "west",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "west",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "west",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "west",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "west",
+			"axis": "x"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "none",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "none",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "none",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "none",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "none",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "north",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "north",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "north",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "north",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "north",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "north",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "east",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "east",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "east",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "east",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "east",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "east",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "south",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "south",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "south",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "south",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "south",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "south",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "top",
+			"extension": "west",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "top",
+			"extension": "west",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "bottom",
+			"extension": "west",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "bottom",
+			"extension": "west",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"type": "double",
+			"extension": "west",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"type": "double",
+			"extension": "west",
+			"axis": "z"
+		},
+		"Name": "spiral_abyss:abyss_gate_horizontal"
+	}
+]

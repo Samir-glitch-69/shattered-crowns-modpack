@@ -1,0 +1,19 @@
+filename = 'abyssal_corrupter-1.0.0.jar'
+name = 'Abyssal Corrupter'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'abyssal_corrupter.jar'
+
+[download]
+hash = 'f6ecb72e3e04057279e6eaae9e97ce0bc575e88a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7999678
+project-id = 1512622

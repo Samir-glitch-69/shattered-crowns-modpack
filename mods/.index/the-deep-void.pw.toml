@@ -1,0 +1,26 @@
+filename = 'the_deep_void-1.99.5-forge-1.20.1.jar'
+name = 'The Deep Void'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v1.99.5 (Forge 1.20.1)'
+
+[download]
+hash = 'f9e2950c6564e509af549458a398a23d2cc5a488'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9397793
+project-id = 982999
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388172'
+type = 'REQUIRED'
