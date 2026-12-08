@@ -1,0 +1,12 @@
+{
+  "_comment": "Items and mods that should always be eligible for relic stat rolls.",
+  "_comment2": "Use 'modid' to force ALL items from a mod to become relic-eligible.",
+  "_comment3": "Use 'modid:itemid' to force one specific item to become relic-eligible.",
+  "_comment4": "Blacklist entries take priority. Prefer specific item IDs because a whole mod may include blocks, materials, or food.",
+  "_comment5": "Entries starting with '_' are treated as examples and ignored.",
+  "_config_version": 1,
+  "whitelist": [
+    "_example_mod: someweaponmod",
+    "_example_item: modid:custom_weapon"
+  ]
+}

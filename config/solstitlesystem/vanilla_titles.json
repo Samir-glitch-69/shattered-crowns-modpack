@@ -1,0 +1,2317 @@
+{
+  "config_version": 13,
+  "titles": [
+    {
+      "id": 1,
+      "name": "Still Breathing",
+      "rarity": "common",
+      "description": "Stay alive through an uninterrupted stretch without dying.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 15
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 2,
+      "name": "Bug Squasher",
+      "rarity": "common",
+      "description": "Hunt spiders until the crawlies no longer trouble you.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:spider",
+          "required": 100
+        }
+      ],
+      "buffs": [
+        {
+          "type": "speed",
+          "value": 0.01
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "The Rookie",
+      "rarity": "common",
+      "description": "Begin your journey by defeating hostile mobs.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 25
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 4,
+      "name": "Grave Digger",
+      "rarity": "common",
+      "description": "Send zombies back to the grave.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:zombie",
+          "required": 75
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 5,
+      "name": "Bone Collector",
+      "rarity": "common",
+      "description": "Hunt skeletons and scatter their bones.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:skeleton",
+          "required": 75
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 6,
+      "name": "Night Owl",
+      "rarity": "common",
+      "description": "Hunt phantoms beneath the night sky.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:phantom",
+          "required": 50
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 7,
+      "name": "Slime Stomper",
+      "rarity": "common",
+      "description": "Stomp through a swarm of slimes.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:slime",
+          "required": 100
+        }
+      ],
+      "buffs": [
+        {
+          "type": "luck",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Boom Dodger",
+      "rarity": "common",
+      "description": "Hunt creepers before their explosions stop you.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:creeper",
+          "required": 75
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor_toughness",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Seafarer",
+      "rarity": "common",
+      "description": "Hunt drowned and make the seas safer.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:drowned",
+          "required": 75
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 10,
+      "name": "The Wanderer",
+      "rarity": "common",
+      "description": "Stay alive through an uninterrupted journey.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 30
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Frog Friend",
+      "rarity": "common",
+      "description": "Help the frogs by hunting slimes wherever they gather.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:slime",
+          "required": 30
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 12,
+      "name": "Cave Crawler",
+      "rarity": "common",
+      "description": "Clear cave spiders from the deepest tunnels.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:cave_spider",
+          "required": 50
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": 13,
+      "name": "Monster Hunter",
+      "rarity": "uncommon",
+      "description": "Hunt hostile mobs and build your reputation as a monster slayer.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 1.0
+        },
+        {
+          "type": "armor",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "The Undead\u0027s Bane",
+      "rarity": "uncommon",
+      "description": "Send a relentless horde of zombies back to the grave.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:zombie",
+          "required": 300
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Sharpshooter",
+      "rarity": "uncommon",
+      "description": "Hunt skeletons until their arrows no longer threaten you.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:skeleton",
+          "required": 300
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Blast Proof",
+      "rarity": "uncommon",
+      "description": "Hunt creepers and show that explosions do not frighten you.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:creeper",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor_toughness",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Still Standing",
+      "rarity": "uncommon",
+      "description": "Keep standing through a long stretch without dying.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 45
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Tidecrasher",
+      "rarity": "uncommon",
+      "description": "Drive back hordes of drowned from the oceans.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:drowned",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Desert Scourge",
+      "rarity": "uncommon",
+      "description": "Hunt husks and become the scourge of the desert.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:husk",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 1.0
+        },
+        {
+          "type": "speed",
+          "value": 0.02
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Frost Bringer",
+      "rarity": "uncommon",
+      "description": "Hunt strays across the frozen wilds.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:stray",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 1.0
+        },
+        {
+          "type": "luck",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "The Bold",
+      "rarity": "uncommon",
+      "description": "Face down hostile mobs without fear.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 400
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Sculk Spelunker",
+      "rarity": "uncommon",
+      "description": "Defeat hostile mobs wherever darkness finds you and prove yourself as a sculk spelunker.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 300
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Drowned Hunter",
+      "rarity": "uncommon",
+      "description": "Hunt drowned and make the oceans safer.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:drowned",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "speed",
+          "value": 0.02
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Trailblazer",
+      "rarity": "uncommon",
+      "description": "Obtain a diamond and enter the next stage of your adventure.",
+      "conditions": [
+        {
+          "type": "advancement",
+          "target": "minecraft:story/mine_diamond",
+          "required": 1
+        }
+      ],
+      "buffs": [
+        {
+          "type": "speed",
+          "value": 0.02
+        },
+        {
+          "type": "luck",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Blaze Breaker",
+      "rarity": "rare",
+      "description": "Hunt blazes in the Nether\u0027s fiery depths.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:blaze",
+          "required": 150
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Voidwalker",
+      "rarity": "rare",
+      "description": "Hunt endermen wherever they wander.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:enderman",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "luck",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Hex Breaker",
+      "rarity": "rare",
+      "description": "Hunt witches until their curses no longer hold power.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:witch",
+          "required": 150
+        }
+      ],
+      "buffs": [
+        {
+          "type": "luck",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Phantom Menace",
+      "rarity": "rare",
+      "description": "Hunt phantoms and survive a long, uninterrupted stretch.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:phantom",
+          "required": 150
+        },
+        {
+          "type": "survival_time",
+          "required": 60
+        }
+      ],
+      "buffs": [
+        {
+          "type": "speed",
+          "value": 0.03
+        },
+        {
+          "type": "armor",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Skull Collector",
+      "rarity": "rare",
+      "description": "Hunt wither skeletons and build a grim legacy.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither_skeleton",
+          "required": 100
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        },
+        {
+          "type": "armor",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "The Resilient",
+      "rarity": "rare",
+      "description": "Prove your resilience by surviving a long, uninterrupted stretch.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 75
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 2.0
+        },
+        {
+          "type": "speed",
+          "value": 0.02
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Raid Captain",
+      "rarity": "rare",
+      "description": "Break raiding forces by hunting pillagers and vindicators.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:pillager",
+          "required": 200
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:vindicator",
+          "required": 50
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Ghast Buster",
+      "rarity": "rare",
+      "description": "Silence the ghasts that haunt the Nether.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ghast",
+          "required": 75
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Tidal Guardian",
+      "rarity": "rare",
+      "description": "Hunt guardians and master the ocean monuments.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:guardian",
+          "required": 100
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor",
+          "value": 2.0
+        },
+        {
+          "type": "luck",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Bastion Raider",
+      "rarity": "rare",
+      "description": "Hunt hoglins and piglin brutes to break a bastion\u0027s defenders.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:hoglin",
+          "required": 100
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:piglin_brute",
+          "required": 50
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        },
+        {
+          "type": "armor",
+          "value": 1.5
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Ancient Guardian",
+      "rarity": "rare",
+      "description": "Defeat elder guardians and claim mastery over the deep.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:elder_guardian",
+          "required": 30
+        }
+      ],
+      "buffs": [
+        {
+          "type": "luck",
+          "value": 2.0
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Nether Initiate",
+      "rarity": "rare",
+      "description": "Gather blaze rods until your Nether expeditions feel routine.",
+      "conditions": [
+        {
+          "type": "advancement",
+          "target": "minecraft:nether/obtain_blaze_rod",
+          "required": 1
+        },
+        {
+          "type": "item_acquired",
+          "target": "minecraft:blaze_rod",
+          "required": 32
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        },
+        {
+          "type": "armor",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Ironclad",
+      "rarity": "epic",
+      "description": "Endure a long, uninterrupted stretch without dying.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 100
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Dragon Slayer",
+      "rarity": "epic",
+      "description": "Defeat the Ender Dragon and claim mastery over the End.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 1
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "max_health",
+          "value": 4.0
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Witherstorm",
+      "rarity": "epic",
+      "description": "Defeat the Wither repeatedly and weather its deadly storm.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 3
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Depth Strider",
+      "rarity": "epic",
+      "description": "Hunt elder guardians in the ocean depths.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:elder_guardian",
+          "required": 20
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Village Shield",
+      "rarity": "epic",
+      "description": "Defend the realm by hunting pillagers and hostile mobs.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:pillager",
+          "required": 300
+        },
+        {
+          "type": "kill_any_hostile",
+          "required": 500
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 2.5
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Soul Reaper",
+      "rarity": "epic",
+      "description": "Reap hostile mobs while surviving a long, uninterrupted stretch.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 1000
+        },
+        {
+          "type": "survival_time",
+          "required": 60
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "max_health",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Nether Stalker",
+      "rarity": "epic",
+      "description": "Stalk blazes, wither skeletons, and ghasts across the Nether.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:blaze",
+          "required": 100
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither_skeleton",
+          "required": 75
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ghast",
+          "required": 25
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "The Unbreakable",
+      "rarity": "epic",
+      "description": "Survive a punishing stretch while defeating hostile mobs.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 150
+        },
+        {
+          "type": "kill_any_hostile",
+          "required": 500
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Warden Slayer",
+      "rarity": "epic",
+      "description": "Defeat a Warden and silence the deep dark.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:warden",
+          "required": 1
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "attack_damage",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Sculk Sovereign",
+      "rarity": "epic",
+      "description": "Defeat Wardens and survive a long, uninterrupted stretch.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:warden",
+          "required": 3
+        },
+        {
+          "type": "survival_time",
+          "required": 120
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 8.0
+        },
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Raid Champion",
+      "rarity": "epic",
+      "description": "Break raids by hunting ravagers and evokers.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ravager",
+          "required": 30
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:evoker",
+          "required": 50
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Arcane Artisan",
+      "rarity": "epic",
+      "description": "Craft enchanting tables and anvils to outfit future expeditions.",
+      "conditions": [
+        {
+          "type": "item_crafted",
+          "target": "minecraft:enchanting_table",
+          "required": 3
+        },
+        {
+          "type": "item_crafted",
+          "target": "minecraft:anvil",
+          "required": 2
+        }
+      ],
+      "buffs": [
+        {
+          "type": "luck",
+          "value": 2.0
+        },
+        {
+          "type": "max_health",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "War Scholar",
+      "rarity": "epic",
+      "description": "Defeat a hostile mob and build an impressive record of damage dealt.",
+      "conditions": [
+        {
+          "type": "damage_dealt",
+          "required": 5000
+        },
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/kill_a_mob",
+          "required": 1
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "War Machine",
+      "rarity": "legendary",
+      "description": "Cut through vast hordes of hostile mobs and become a legend of combat.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 2000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "max_health",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Timeless",
+      "rarity": "legendary",
+      "description": "Remain alive through an extraordinary, uninterrupted journey.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 250
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 8.0
+        },
+        {
+          "type": "speed",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Nether Lord",
+      "rarity": "legendary",
+      "description": "Hunt blazes and wither skeletons, then endure without dying.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:blaze",
+          "required": 150
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither_skeleton",
+          "required": 100
+        },
+        {
+          "type": "survival_time",
+          "required": 100
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 3.0
+        },
+        {
+          "type": "max_health",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "End Sovereign",
+      "rarity": "legendary",
+      "description": "Defeat Ender Dragons and hunt endermen to dominate the End.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 3
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:enderman",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "luck",
+          "value": 3.0
+        },
+        {
+          "type": "speed",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Boss Slayer",
+      "rarity": "legendary",
+      "description": "Defeat Withers, Ender Dragons, and elder guardians until no boss feels safe.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 3
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 3
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:elder_guardian",
+          "required": 10
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "max_health",
+          "value": 6.0
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "The Indomitable",
+      "rarity": "legendary",
+      "description": "Cut through immense hostile hordes and endure without dying.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 3000
+        },
+        {
+          "type": "survival_time",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "armor",
+          "value": 4.0
+        },
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "speed",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Nightmare",
+      "rarity": "legendary",
+      "description": "Hunt phantoms and witches while surviving a long, uninterrupted stretch.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:phantom",
+          "required": 300
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:witch",
+          "required": 200
+        },
+        {
+          "type": "survival_time",
+          "required": 150
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "speed",
+          "value": 0.04
+        },
+        {
+          "type": "luck",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Deep Dark Conqueror",
+      "rarity": "legendary",
+      "description": "Defeat Wardens and Ender Dragons while cutting through hostile hordes.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:warden",
+          "required": 5
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 2
+        },
+        {
+          "type": "kill_any_hostile",
+          "required": 2000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 3.5
+        },
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "speed",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Boss Hunter",
+      "rarity": "legendary",
+      "description": "Hunt Withers and Wardens, then prove you can endure without dying.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 5
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:warden",
+          "required": 3
+        },
+        {
+          "type": "survival_time",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 4.0
+        },
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "armor",
+          "value": 4.0
+        },
+        {
+          "type": "luck",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Supply Commander",
+      "rarity": "legendary",
+      "description": "Stockpile Totems of Undying and ender pearls for the journeys ahead.",
+      "conditions": [
+        {
+          "type": "item_acquired",
+          "target": "minecraft:totem_of_undying",
+          "required": 5
+        },
+        {
+          "type": "item_acquired",
+          "target": "minecraft:ender_pearl",
+          "required": 64
+        }
+      ],
+      "buffs": [
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "luck",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Iron Bulwark",
+      "rarity": "legendary",
+      "description": "Endure heavy damage while stockpiling Golden Apples.",
+      "conditions": [
+        {
+          "type": "damage_taken",
+          "required": 4000
+        },
+        {
+          "type": "item_acquired",
+          "target": "minecraft:golden_apple",
+          "required": 64
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "armor",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "The Undying",
+      "rarity": "mythical",
+      "description": "Survive an extraordinary stretch while cutting through hostile hordes.",
+      "conditions": [
+        {
+          "type": "survival_time",
+          "required": 300
+        },
+        {
+          "type": "kill_any_hostile",
+          "required": 1500
+        }
+      ],
+      "buffs": [
+        {
+          "type": "max_health",
+          "value": 8.0
+        },
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "attack_damage",
+          "value": 3.0
+        },
+        {
+          "type": "speed",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Apex Predator",
+      "rarity": "mythical",
+      "description": "Hunt Withers, Ender Dragons, and elder guardians to prove no boss is beyond you.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 3
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 2
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:elder_guardian",
+          "required": 20
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 4.0
+        },
+        {
+          "type": "max_health",
+          "value": 8.0
+        },
+        {
+          "type": "armor",
+          "value": 3.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "World Ender",
+      "rarity": "mythical",
+      "description": "Slaughter hostile hordes and repeatedly defeat Withers and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 3000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 3
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 3
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 4.0
+        },
+        {
+          "type": "max_health",
+          "value": 6.0
+        },
+        {
+          "type": "armor",
+          "value": 4.0
+        },
+        {
+          "type": "speed",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Death Incarnate",
+      "rarity": "mythical",
+      "description": "Cut through immense hostile hordes while surviving an extraordinary stretch.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 4000
+        },
+        {
+          "type": "survival_time",
+          "required": 200
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 4.0
+        },
+        {
+          "type": "max_health",
+          "value": 8.0
+        },
+        {
+          "type": "armor",
+          "value": 2.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Silence Incarnate",
+      "rarity": "mythical",
+      "description": "Defeat Wardens, destroy hostile hordes, and endure an extraordinary stretch.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:warden",
+          "required": 10
+        },
+        {
+          "type": "kill_any_hostile",
+          "required": 4000
+        },
+        {
+          "type": "survival_time",
+          "required": 400
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 5.0
+        },
+        {
+          "type": "max_health",
+          "value": 10.0
+        },
+        {
+          "type": "armor",
+          "value": 5.0
+        },
+        {
+          "type": "speed",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Colossus Breaker",
+      "rarity": "mythical",
+      "description": "Land a devastating single hit and build a massive record of damage dealt.",
+      "conditions": [
+        {
+          "type": "highest_hit",
+          "required": 40
+        },
+        {
+          "type": "damage_dealt",
+          "required": 12000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 5.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 3.0
+        },
+        {
+          "type": "speed",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Godslayer",
+      "rarity": "supreme",
+      "description": "Defeat Withers and Ender Dragons, cut through hostile hordes, and endure without dying.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 5
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 5
+        },
+        {
+          "type": "kill_any_hostile",
+          "required": 2500
+        },
+        {
+          "type": "survival_time",
+          "required": 350
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 5.0
+        },
+        {
+          "type": "max_health",
+          "value": 8.0
+        },
+        {
+          "type": "armor",
+          "value": 5.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 4.0
+        },
+        {
+          "type": "speed",
+          "value": 0.05
+        },
+        {
+          "type": "luck",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "The Eternal One",
+      "rarity": "supreme",
+      "description": "Endure beyond mortal limits while destroying hostile hordes, Withers, and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 10000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 10
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 10
+        },
+        {
+          "type": "survival_time",
+          "required": 800
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 5.0
+        },
+        {
+          "type": "max_health",
+          "value": 12.0
+        },
+        {
+          "type": "armor",
+          "value": 5.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 4.0
+        },
+        {
+          "type": "speed",
+          "value": 0.05
+        },
+        {
+          "type": "luck",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "???",
+      "rarity": "supreme",
+      "description": "Push survival and combat beyond reason; hostile hordes, Withers, and Ender Dragons await.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 15000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 20
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 20
+        },
+        {
+          "type": "survival_time",
+          "required": 1000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 6.0
+        },
+        {
+          "type": "max_health",
+          "value": 14.0
+        },
+        {
+          "type": "armor",
+          "value": 6.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 5.0
+        },
+        {
+          "type": "speed",
+          "value": 0.05
+        },
+        {
+          "type": "luck",
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Realm Breaker",
+      "rarity": "supreme",
+      "description": "Shatter the limits of survival while defeating hostile hordes, Withers, and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 6000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 8
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 8
+        },
+        {
+          "type": "survival_time",
+          "required": 450
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 5.5
+        },
+        {
+          "type": "max_health",
+          "value": 10.0
+        },
+        {
+          "type": "armor",
+          "value": 4.5
+        },
+        {
+          "type": "armor_toughness",
+          "value": 4.5
+        },
+        {
+          "type": "speed",
+          "value": 0.05
+        },
+        {
+          "type": "luck",
+          "value": 4.5
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "The Unyielding",
+      "rarity": "supreme",
+      "description": "Remain unyielding through an immense hostile campaign and extraordinary survival.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 8000
+        },
+        {
+          "type": "survival_time",
+          "required": 600
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 7.0
+        },
+        {
+          "type": "max_health",
+          "value": 12.0
+        },
+        {
+          "type": "armor",
+          "value": 5.5
+        },
+        {
+          "type": "armor_toughness",
+          "value": 6.0
+        },
+        {
+          "type": "speed",
+          "value": 0.06
+        },
+        {
+          "type": "luck",
+          "value": 5.0
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Oblivion",
+      "rarity": "supreme",
+      "description": "Bring oblivion to hostile hordes, Withers, and Ender Dragons while refusing to die.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 10000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 12
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 12
+        },
+        {
+          "type": "survival_time",
+          "required": 800
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 8.0
+        },
+        {
+          "type": "max_health",
+          "value": 14.0
+        },
+        {
+          "type": "armor",
+          "value": 6.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 7.0
+        },
+        {
+          "type": "speed",
+          "value": 0.06
+        },
+        {
+          "type": "luck",
+          "value": 6.0
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Abyssal Warlord",
+      "rarity": "supreme",
+      "description": "Command the abyss by defeating Wardens, Withers, Ender Dragons, and hostile hordes.",
+      "conditions": [
+        {
+          "type": "kill_mob",
+          "target": "minecraft:warden",
+          "required": 15
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 8
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 5
+        },
+        {
+          "type": "kill_any_hostile",
+          "required": 5000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 6.0
+        },
+        {
+          "type": "max_health",
+          "value": 12.0
+        },
+        {
+          "type": "armor",
+          "value": 5.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 4.0
+        },
+        {
+          "type": "speed",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Grandmaster Adventurer",
+      "rarity": "supreme",
+      "description": "Explore many biomes, craft Netherite Ingots, deal immense total damage, and land a devastating hit.",
+      "conditions": [
+        {
+          "type": "advancement",
+          "target": "minecraft:adventure/adventuring_time",
+          "required": 1
+        },
+        {
+          "type": "item_crafted",
+          "target": "minecraft:netherite_ingot",
+          "required": 8
+        },
+        {
+          "type": "damage_dealt",
+          "required": 20000
+        },
+        {
+          "type": "highest_hit",
+          "required": 55
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 6.0
+        },
+        {
+          "type": "max_health",
+          "value": 8.0
+        },
+        {
+          "type": "armor",
+          "value": 5.0
+        },
+        {
+          "type": "luck",
+          "value": 4.0
+        },
+        {
+          "type": "speed",
+          "value": 0.04
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Calamity",
+      "rarity": "apex",
+      "description": "Become a calamity through relentless survival and victories over hostile hordes, Withers, and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 12000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 15
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 15
+        },
+        {
+          "type": "survival_time",
+          "required": 1000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 9.0
+        },
+        {
+          "type": "max_health",
+          "value": 16.0
+        },
+        {
+          "type": "armor",
+          "value": 9.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 8.0
+        },
+        {
+          "type": "speed",
+          "value": 0.07
+        },
+        {
+          "type": "luck",
+          "value": 7.0
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "The Forsaken",
+      "rarity": "apex",
+      "description": "Defy fate by enduring and destroying hostile hordes, Withers, and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 15000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 20
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 20
+        },
+        {
+          "type": "survival_time",
+          "required": 1500
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 10.0
+        },
+        {
+          "type": "max_health",
+          "value": 18.0
+        },
+        {
+          "type": "armor",
+          "value": 10.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 9.0
+        },
+        {
+          "type": "speed",
+          "value": 0.07
+        },
+        {
+          "type": "luck",
+          "value": 8.0
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Void Walker",
+      "rarity": "apex",
+      "description": "Walk beyond death through impossible survival and war against hostile hordes, Withers, and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 20000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 25
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 25
+        },
+        {
+          "type": "survival_time",
+          "required": 2000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 11.0
+        },
+        {
+          "type": "max_health",
+          "value": 20.0
+        },
+        {
+          "type": "armor",
+          "value": 11.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 10.0
+        },
+        {
+          "type": "speed",
+          "value": 0.08
+        },
+        {
+          "type": "luck",
+          "value": 9.0
+        },
+        {
+          "type": "damage_multiplier",
+          "value": 1.15
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Ascendant",
+      "rarity": "ultimate",
+      "description": "Ascend beyond mortal limits through survival and conquest of hostile hordes, Withers, and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 30000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 40
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 40
+        },
+        {
+          "type": "survival_time",
+          "required": 3000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 12.0
+        },
+        {
+          "type": "max_health",
+          "value": 22.0
+        },
+        {
+          "type": "armor",
+          "value": 12.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 11.0
+        },
+        {
+          "type": "speed",
+          "value": 0.08
+        },
+        {
+          "type": "luck",
+          "value": 10.0
+        },
+        {
+          "type": "damage_multiplier",
+          "value": 1.2
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "The Absolute",
+      "rarity": "ultimate",
+      "description": "Reach the pinnacle by enduring and conquering hostile hordes, Withers, and Ender Dragons.",
+      "conditions": [
+        {
+          "type": "kill_any_hostile",
+          "required": 40000
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:wither",
+          "required": 50
+        },
+        {
+          "type": "kill_mob",
+          "target": "minecraft:ender_dragon",
+          "required": 50
+        },
+        {
+          "type": "survival_time",
+          "required": 5000
+        }
+      ],
+      "buffs": [
+        {
+          "type": "attack_damage",
+          "value": 14.0
+        },
+        {
+          "type": "max_health",
+          "value": 25.0
+        },
+        {
+          "type": "armor",
+          "value": 14.0
+        },
+        {
+          "type": "armor_toughness",
+          "value": 12.0
+        },
+        {
+          "type": "speed",
+          "value": 0.09
+        },
+        {
+          "type": "luck",
+          "value": 12.0
+        },
+        {
+          "type": "damage_multiplier",
+          "value": 1.25
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Admin",
+      "rarity": "ultimate",
+      "description": "Operator-only title; grant it with /sol titlesystem grant.",
+      "conditions": [],
+      "buffs": [
+        {
+          "type": "damage_multiplier",
+          "value": 2.0
+        }
+      ]
+    }
+  ],
+  "title_id_schema_version": 1
+}

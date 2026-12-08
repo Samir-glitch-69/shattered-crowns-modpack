@@ -1,0 +1,12 @@
+{
+  "_comment": "Items and mods to exclude from the relic stat system.",
+  "_comment2": "Use 'modid' to blacklist ALL items from a mod (e.g., 'somemod').",
+  "_comment3": "Use 'modid:itemid' to blacklist a specific item (e.g., 'minecraft:wooden_sword').",
+  "_comment4": "Entries starting with '_' are treated as examples and ignored.",
+  "_config_version": 1,
+  "blacklist": [
+    "_example_mod: somemod",
+    "_example_item: minecraft:wooden_sword",
+    "_example_item: modid:custom_weapon"
+  ]
+}

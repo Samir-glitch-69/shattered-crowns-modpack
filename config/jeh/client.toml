@@ -1,0 +1,47 @@
+
+#Just Enough Hiding
+#Settings file: config/jeh/client.toml
+[intentRecording]
+	#Record what other mods (and the recipe viewer itself, JEI/EMI) do to hide or show
+	#ingredients: runtime removal/addition, visibility changes, edit mode, hidden tags,
+	#server-side absence, and recipe/category hiding.
+	#Turn this off to disable all recording.
+	enabled = true
+
+#Reveal module
+[reveal]
+	#Bypass hiding when the recipe viewer starts (JEI and/or EMI):
+	#ingredients hidden by tags, edit mode or the blacklist are shown again;
+	#ingredients removed at runtime are restored (any ingredient type);
+	#hidden recipes, recipe categories and EMI data-pack hides are revealed.
+	#When JEI's showHiddenIngredients or EMI's index-source already includes the
+	#registries, JEH skips its own equivalent re-add to avoid duplicating it.
+	#Toggling this at runtime does not undo reveals that were already applied.
+	enabled = true
+
+#JEHide: hide ListEHiding entries from the recipe viewer
+[jehide]
+	#Read the enabled entries of config/jeh/listehiding.json and hide the matching
+	#ingredients, recipes and recipe categories from JEI/EMI (runtime visibility only,
+	#never written to the viewer's config files). Re-applied when the viewer reloads,
+	#when the list changes, or on resource reload.
+	#Takes precedence over the reveal module for its targets.
+	enabled = true
+	#Also treat recorded intents (hide kinds) as hide rules, so everything the reveal
+	#module brings back is re-hidden from one place. Re-applied after intent changes
+	#(debounced). Turn off to keep JEHide driven by the list only.
+	applyIntents = true
+
+#Intent viewer GUI
+[intentView]
+	#Sort modes offered in the intent viewer.
+	#Each entry is a comma-separated list of keys with an optional ':asc' or ':desc' suffix.
+	#Available keys: source, kind, target, count, sequence.
+	#Default direction is ascending, except 'count' which defaults to descending when written as 'count:desc'.
+	sortModes = ["source,kind,target", "kind,source,target", "target", "count:desc", "sequence"]
+	#Where the JEI bookmark key applies in the intent viewer:
+	#ICON - only while hovering the item icon;
+	#ROW  - anywhere on the row.
+	#Allowed Values: ICON, ROW
+	bookmarkTarget = "ICON"
+

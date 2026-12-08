@@ -1,0 +1,100 @@
+{
+  "_comment": "Set bonus configuration for Sol's Relic System. Supports material-based and custom item-based sets.",
+  "_comment2": "material_sets: matched by armor material name (e.g. 'leather', 'iron'). custom_sets: matched by specific item registry names.",
+  "_comment3": "Supported stats: ATK_PERCENT, DEF_PERCENT, HP_PERCENT, CRIT_RATE, CRIT_DAMAGE, MOVEMENT_SPEED, LUCK_PERCENT, ATTACK_SPEED, ATK_FLAT, DEF_FLAT, HP_FLAT, JUMP_SPEED, DURABILITY_PERCENT",
+  "_comment4": "You can define 2-piece only sets by omitting the 4piece field. Custom set items use 'modid:item_name' registry names.",
+  "_comment5": "HOW TO ADD CUSTOM SETS: Under 'custom_sets', create a new entry with a unique ID (no underscore prefix). List the item registry names in 'items'. See the example below.",
+  "_comment6": "Optional name_key/lore_key values are resolved from client lang files; name/lore remain literal fallbacks for custom sets.",
+  "_config_version": 6,
+  "material_sets": {
+    "leather": {
+      "name": "Leather",
+      "name_key": "solsrelicsystem.set.leather.name",
+      "lore": "Worn by wanderers who endure the wild.",
+      "lore_key": "solsrelicsystem.set.leather.lore",
+      "2piece": { "HP_PERCENT": 5.0 },
+      "4piece": { "HP_PERCENT": 10.0, "DEF_PERCENT": 5.0 }
+    },
+    "iron": {
+      "name": "Iron",
+      "name_key": "solsrelicsystem.set.iron.name",
+      "lore": "The steadfast armor of front-line knights.",
+      "lore_key": "solsrelicsystem.set.iron.lore",
+      "2piece": { "DEF_PERCENT": 10.0 },
+      "4piece": { "DEF_PERCENT": 15.0, "ATK_PERCENT": 5.0 }
+    },
+    "gold": {
+      "name": "Gold",
+      "name_key": "solsrelicsystem.set.gold.name",
+      "lore": "Fortune favors those who gleam.",
+      "lore_key": "solsrelicsystem.set.gold.lore",
+      "2piece": { "LUCK_PERCENT": 15.0 },
+      "4piece": { "LUCK_PERCENT": 20.0, "CRIT_DAMAGE": 10.0 }
+    },
+    "diamond": {
+      "name": "Diamond",
+      "name_key": "solsrelicsystem.set.diamond.name",
+      "lore": "Cut from the earth's unbreakable heart.",
+      "lore_key": "solsrelicsystem.set.diamond.lore",
+      "2piece": { "ATK_PERCENT": 8.0 },
+      "4piece": { "ATK_PERCENT": 12.0, "CRIT_RATE": 8.0 }
+    },
+    "netherite": {
+      "name": "Netherite",
+      "name_key": "solsrelicsystem.set.netherite.name",
+      "lore": "Forged in hellfire, tempered by conquest.",
+      "lore_key": "solsrelicsystem.set.netherite.lore",
+      "2piece": { "ATK_PERCENT": 10.0 },
+      "4piece": { "ATK_PERCENT": 15.0, "CRIT_RATE": 5.0, "CRIT_DAMAGE": 10.0 }
+    },
+    "chainmail": {
+      "name": "Chainmail",
+      "name_key": "solsrelicsystem.set.chainmail.name",
+      "lore": "Light rings for those who strike and fade.",
+      "lore_key": "solsrelicsystem.set.chainmail.lore",
+      "2piece": { "DEF_PERCENT": 8.0 },
+      "4piece": { "DEF_PERCENT": 12.0, "MOVEMENT_SPEED": 3.0 }
+    },
+    "turtle": {
+      "name": "Turtle",
+      "name_key": "solsrelicsystem.set.turtle.name",
+      "lore": "The ocean's blessing shields its bearer.",
+      "lore_key": "solsrelicsystem.set.turtle.lore",
+      "2piece": { "HP_PERCENT": 10.0 },
+      "4piece": { "HP_PERCENT": 15.0, "DEF_PERCENT": 5.0 }
+    }
+  },
+  "custom_sets": {
+    "_instructions": {
+      "_1": "To add a custom set, create an entry WITHOUT the underscore prefix.",
+      "_2": "The key is the set ID (any unique name you want).",
+      "_3": "'items' is an array of item registry names (modid:item_name).",
+      "_4": "Find item registry names with F3+H (advanced tooltips) in-game.",
+      "_5": "Example: 'minecraft:diamond_helmet' or 'mymod:custom_chestplate'.",
+      "_6": "You can have 2-piece only sets by omitting '4piece'."
+    },
+    "_example_shadow_set": {
+      "name": "Shadow Walker",
+      "lore": "Born from the void between worlds.",
+      "items": [
+        "examplemod:shadow_helmet",
+        "examplemod:shadow_chestplate",
+        "examplemod:shadow_leggings",
+        "examplemod:shadow_boots"
+      ],
+      "2piece": { "MOVEMENT_SPEED": 8.0, "CRIT_RATE": 5.0 },
+      "4piece": { "CRIT_RATE": 15.0, "CRIT_DAMAGE": 25.0, "ATK_PERCENT": 10.0 }
+    },
+    "_example_guardian_set": {
+      "name": "Guardian's Oath",
+      "lore": "An unbreakable vow to protect.",
+      "items": [
+        "examplemod:guardian_helmet",
+        "examplemod:guardian_chestplate",
+        "examplemod:guardian_leggings",
+        "examplemod:guardian_boots"
+      ],
+      "2piece": { "HP_PERCENT": 15.0, "DEF_PERCENT": 10.0 }
+    }
+  }
+}

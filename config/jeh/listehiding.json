@@ -1,0 +1,8 @@
+{
+  "entries": [
+    { "kind": "pattern", "scope": "recipe", "pattern": "*_armor_trim_smithing_template", "mode": "glob", "enabled": true, "note": "default" },
+    { "kind": "ingredient", "typeUid": "minecraft:item_stack", "uid": "ae2:facade", "enabled": false, "note": "default" },
+    { "kind": "ingredient", "typeUid": "minecraft:item_stack", "uid": "create:copycat_panel", "enabled": false, "note": "default" },
+    { "kind": "ingredient", "typeUid": "minecraft:item_stack", "uid": "refinedstorage:cover", "enabled": false, "note": "default" }
+  ]
+}

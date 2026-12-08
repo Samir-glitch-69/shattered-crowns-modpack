@@ -410,11 +410,11 @@ _version = 6
 				#  overhangs or walls for floating objects. 
 				#  Tweaking the caveCullingHeight, can resolve some 
 				#  of those issues.
-				enableCaveCulling = true
+				enableCaveCulling = false
 				#
 				# At what Y value should cave culling start? 
 				# Lower this value if you get walls for areas with 0 light.
-				caveCullingHeight = 60
+				caveCullingHeight = 50
 				#
 				# If false all beacons near the camera won't be drawn to prevent vanilla overdraw. 
 				# If true all beacons will be rendered. 
@@ -503,7 +503,7 @@ _version = 6
 				# Note:
 				# Some DH settings will be disabled and/or changed to improve 
 				# visuals when DH rendering is disabled.
-				ignoredDimensionCsv = "minecraft:the_nether,minecraft:the_end,deeperdarker:otherside,blue_skies:everbright,blue_skies:everdawn,undergarden:undergarden"
+				ignoredDimensionCsv = "theabyss:the_abyss,minecraft:the_nether,minecraft:the_end,deeperdarker:otherside,blue_skies:everbright,blue_skies:everdawn,undergarden:undergarden"
 				#
 				# Requires a restart to change. 
 				#  

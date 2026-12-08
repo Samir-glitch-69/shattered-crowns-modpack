@@ -1,0 +1,241 @@
+
+#Sol's Relic System - Configuration
+#Author: solmochi
+[general]
+	#Enable or disable the entire relic system
+	enabled = true
+	#Client-side display option: show relic stats in item tooltips.
+	#Each multiplayer player controls this through their own local config.
+	showRelicTooltip = true
+	#Show relic level prefix in item name (e.g., '+15 Diamond Helmet')
+	showLevelInName = true
+	#Client-side display option: show set bonus information in armor tooltips.
+	#Each multiplayer player controls this through their own local config.
+	showSetBonusesTooltip = true
+
+#Crit Rate / Crit Damage system settings
+[crit]
+	#Enable the revamped crit system
+	critSystemEnabled = true
+	#Disable vanilla Minecraft crit (jump + hit = 1.5x)
+	disableVanillaCrit = true
+	#Base crit rate for all players (percentage)
+	#Range: 0.0 ~ 100.0
+	baseCritRate = 5.0
+	#Base crit damage for all players (percentage, 50 = 1.0x, 100 = 1.25x, 150 = 1.5x)
+	#Range: 0.0 ~ 1000.0
+	baseCritDamage = 50.0
+	#Maximum crit rate cap (percentage)
+	#Range: 1.0 ~ 100.0
+	maxCritRate = 100.0
+
+#Aster Core settings for mob/chest drops and Aster Table leveling
+[asterCores]
+	#Enable Aster Core drops from configured mobs and chest loot.
+	dropEnabled = true
+	#Tier 1 Aster Core chance per eligible mob (percentage, 1 = 1%).
+	#Chest loot uses this as its base chance before the category multiplier.
+	#The combined chance of any Aster Core is the sum of all three tier chances, capped at 100%.
+	#Range: 0.0 ~ 100.0
+	tier1DropChance = 1.0
+	#Tier 2 Aster Core chance per eligible mob (percentage, 3 = 3%).
+	#Chest loot uses this as its base chance before the category multiplier.
+	#Range: 0.0 ~ 100.0
+	tier2DropChance = 3.0
+	#Tier 3 Aster Core chance per eligible mob (percentage, 8 = 8%).
+	#Chest loot uses this as its base chance before the category multiplier.
+	#Range: 0.0 ~ 100.0
+	tier3DropChance = 8.0
+	#XP given by Tier 1 Aster Core (highest tier, fastest leveling)
+	#Range: 1 ~ 10000
+	tier1XP = 500
+	#XP given by Tier 2 Aster Core (moderate leveling)
+	#Range: 1 ~ 10000
+	tier2XP = 200
+	#XP given by Tier 3 Aster Core (slowest leveling)
+	#Range: 1 ~ 10000
+	tier3XP = 80
+
+#Dust of Enlightenment - Supreme rarity sub-stat reroll item
+[dustOfEnlightenment]
+	#Enable Dust of Enlightenment drops from configured mobs and chest loot.
+	#When disabled, Dust is obtainable only via commands or Creative mode.
+	dropEnabled = true
+	#After this many consecutive rerolls on the same item,
+	#guarantee at least one sub-stat rolls the highest-tier value.
+	#Set to 0 to disable pity system.
+	#Range: 0 ~ 100
+	pityThreshold = 5
+
+#Chest loot settings for Aster Cores and Dust of Enlightenment.
+#Aster Core chances use multipliers; Dust chances are direct final percentages.
+#Higher Aster multipliers can also allow multi-core stacks.
+[chestLoot]
+	#Enable Aster Cores and Dust as chest loot.
+	enabled = true
+	#Aster Core chance multiplier for regular Minecraft chest loot tables.
+	#Higher multipliers can also allow multi-core stacks.
+	#Range: 0.0 ~ 10.0
+	commonMultiplier = 1.0
+	#Aster Core multiplier for rare vanilla chest loot tables (e.g. bastion treasure, nether bridge).
+	#Range: 0.0 ~ 10.0
+	rareMultiplier = 1.5
+	#Aster Core multiplier for Ancient City chest loot tables.
+	#Range: 0.0 ~ 10.0
+	ancientCityMultiplier = 2.0
+	#Aster Core multiplier for End City chest loot tables.
+	#Range: 0.0 ~ 10.0
+	endCityMultiplier = 3.0
+	#Aster Core multiplier for non-minecraft namespace chest loot tables.
+	#Range: 0.0 ~ 10.0
+	moddedMultiplier = 1.25
+	#Final Dust of Enlightenment chance for common vanilla chest loot tables.
+	#Range: 0.0 ~ 100.0
+	dustCommonChance = 1.0
+	#Final Dust of Enlightenment chance for rare vanilla chest loot tables.
+	#Range: 0.0 ~ 100.0
+	dustRareChance = 3.0
+	#Final Dust of Enlightenment chance for Ancient City and Ancient City Ice Box chest loot tables.
+	#Range: 0.0 ~ 100.0
+	dustAncientCityChance = 5.0
+	#Final Dust of Enlightenment chance for End City Treasure chest loot tables.
+	#Range: 0.0 ~ 100.0
+	dustEndCityChance = 7.0
+	#Allow Dust of Enlightenment in non-minecraft namespace chest loot tables.
+	#Disabled by default so common barrels/chests in modded structures cannot make this endgame material easy to farm.
+	enableDustInModdedChests = false
+	#Final Dust of Enlightenment chance for non-minecraft namespace chest loot tables when enabled.
+	#Range: 0.0 ~ 100.0
+	dustModdedChance = 3.0
+
+#Relic leveling system settings
+[leveling]
+	#Base value used by the relic XP curve.
+	#At the default value of 50, the first level costs 135 XP.
+	#Range: 1 ~ 10000
+	baseXPPerLevel = 50
+	#Quadratic growth factor for XP requirements.
+	#Higher values make later levels progressively more expensive; 0 disables quadratic growth.
+	#Range: 0.0 ~ 5.0
+	xpScalingFactor = 0.25
+	#Level interval for sub-stat upgrades (4 = upgrade at +4, +8, +12, +16, +20, +24)
+	#Range: 1 ~ 10
+	subStatUpgradeInterval = 4
+
+#Armor set bonus settings
+[setBonuses]
+	#Enable material and custom item set bonuses (including 2-piece and 4-piece bonuses)
+	enabled = true
+
+#Relic recycling settings
+[recycling]
+	#Enable /sol relicsystem recycle, which converts an upgraded held relic into Tier 3 Aster Cores
+	enabled = true
+	#Percentage of invested XP refunded as Aster Core T3 equivalent (60 = 60%)
+	#Range: 0.0 ~ 100.0
+	refundPercent = 60.0
+
+#Balance and tuning settings
+[balance]
+	#Maximum number of generated sub-stats a relic can have.
+	#Lowering this does not delete sub-stats already stored on existing relics.
+	#Range: 1 ~ 8
+	maxSubStats = 4
+	#Weight multiplier for Crit Rate/DMG appearing as sub-stats (0.5 = half as likely)
+	#Range: 0.1 ~ 2.0
+	critSubStatWeightMultiplier = 0.5
+	#Stat effectiveness multiplier for offhand (second weapon) relics.
+	#0.5 = offhand relic stats apply at 50% effectiveness.
+	#Prevents dual-wielding swords for double stat stacking exploitation.
+	#Set to 1.0 to disable the penalty (not recommended).
+	#Range: 0.0 ~ 1.0
+	offhandStatEfficiency = 0.5
+	#Maximum total ATK Speed bonus from relics (percentage).
+	#25 = relics can increase attack speed by up to +25% total.
+	#Prevents stacking ATK SPD on every slot for absurd attack rates.
+	#Range: 0.0 ~ 200.0
+	maxAtkSpeedBonus = 25.0
+	#Maximum total Movement Speed bonus from relics (percentage).
+	#20 = relics can increase move speed by up to +20% total.
+	#Prevents stacking Move SPD for uncatchable PvP speeds.
+	#Range: 0.0 ~ 200.0
+	maxMovementSpeedBonus = 20.0
+
+#Phantom slot interaction lock while in combat.
+[phantomSlots]
+	#Enable phantom slots feature globally.
+	#When false, phantom slots are hidden and unusable.
+	enabled = true
+	#Seconds after combat before phantom slots can be toggled or changed.
+	#Set to 0 to disable combat lock.
+	#Range: 0 ~ 600
+	combatLockSeconds = 30
+	#Allow operators/admins (permission level 2+) to bypass phantom combat lock.
+	opsBypassCombatLock = false
+	#Client-side display option: show the phantom combat lock HUD badge.
+	#Disabled by default; each multiplayer player can enable it in their own local config.
+	combatHudEnabled = false
+	#Client-side display option: where to show the phantom combat lock HUD badge.
+	#Options: HOTBAR_LEFT, HOTBAR_RIGHT, TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT, CENTER.
+	#BOTTOM_RIGHT keeps it away from the hotbar and most minimap overlays.
+	combatHudAnchor = "BOTTOM_RIGHT"
+	#Client-side horizontal offset for the phantom combat lock HUD badge, in pixels.
+	#Negative moves left, positive moves right.
+	#Range: -10000 ~ 10000
+	combatHudXOffset = 0
+	#Client-side vertical offset for the phantom combat lock HUD badge, in pixels.
+	#Negative moves up, positive moves down.
+	#Range: -10000 ~ 10000
+	combatHudYOffset = 0
+
+#Stat scaling multipliers. Use these to nerf or buff specific stat types.
+#1.0 = default (100%), 0.5 = halved, 0.7 = 70% of original value.
+#These apply to BOTH main stat and sub-stat contributions.
+[statScaling]
+	#Multiplier for HP Flat stat effectiveness (default 0.7 = 70%)
+	#Range: 0.1 ~ 2.0
+	hpFlatScaling = 0.7
+	#Multiplier for HP% stat effectiveness (default 0.7 = 70%)
+	#Range: 0.1 ~ 2.0
+	hpPercentScaling = 0.7
+	#Multiplier for DEF Flat stat effectiveness (default 0.7 = 70%)
+	#Range: 0.1 ~ 2.0
+	defFlatScaling = 0.7
+	#Multiplier for DEF% stat effectiveness (default 0.7 = 70%)
+	#Range: 0.1 ~ 2.0
+	defPercentScaling = 0.7
+	#Multiplier for ATK Flat stat effectiveness (default 0.50 = 50%).
+	#Reducing this prevents flat ATK stacking from closing the gap
+	#between low-tier and high-tier weapons via relic sub-stats alone.
+	#Range: 0.1 ~ 2.0
+	atkFlatScaling = 0.5
+	#Multiplier for ATK% stat effectiveness (default 0.70 = 70%).
+	#Manual config changes are preserved across restarts.
+	#IMPORTANT: This is the primary ATK balance knob.
+	#ATK% is easy to stack (available on all 6 equipment slots). Without
+	#scaling, pure ATK builds can outdamage crit builds that require
+	#investment in BOTH Crit Rate AND Crit DMG. Higher values make ATK%
+	#feel more rewarding; lower values make crit builds more dominant.
+	#Range: 0.1 ~ 2.0
+	atkPercentScaling = 0.7
+
+#Cross-mod integration settings with Sol's Item Rarity Mod.
+[crossMod]
+	#When true, disables ItemRarityMod's rarity-based stat bonuses (attribute modifiers)
+	#while both mods are installed. This prevents stat stacking since SolsRelicSystem
+	#provides its own sub-stat system. Set to false if you want both stat systems active.
+	disableRarityStatBonuses = true
+
+#Universal ATK damage settings.
+#When enabled, ATK/ATK% bonuses apply to supported non-melee damage whose owning player can be resolved,
+#including direct player damage, projectiles, and supported tameable summons.
+[universalDamage]
+	#Enable universal ATK damage (ATK/ATK% buffs all player damage sources)
+	enabled = true
+	#Efficiency of ATK Flat when applied to non-melee damage (1.0 = full, 0.5 = half)
+	#Range: 0.0 ~ 2.0
+	flatEfficiency = 0.75
+	#Efficiency of ATK% when applied to non-melee damage (1.0 = full, 0.5 = half)
+	#Range: 0.0 ~ 2.0
+	percentEfficiency = 0.75
+

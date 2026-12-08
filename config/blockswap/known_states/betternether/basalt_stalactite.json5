@@ -1,0 +1,1301 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "0",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "1",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "2",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "3",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "4",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "5",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "6",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "7",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "8",
+			"lava_falling": "true"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "0",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "0",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "0",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "0",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "0",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "0",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "0",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "1",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "2",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "3",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "4",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "5",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "6",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "7",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "0",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "1",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "2",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "3",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "4",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "5",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "6",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"size": "7",
+			"lava_level": "8",
+			"lava_falling": "false"
+		},
+		"Name": "betternether:basalt_stalactite"
+	}
+]

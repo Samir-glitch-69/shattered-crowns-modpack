@@ -1,0 +1,12 @@
+{
+  "_config_version": 4,
+  "entity_drop_chances": {
+    "minecraft:warden": 5.0,
+    "minecraft:ender_dragon": 8.0,
+    "minecraft:wither": 3.0,
+    "minecraft:elder_guardian": 2.0,
+    "minecraft:ravager": 1.0,
+    "minecraft:piglin_brute": 0.5,
+    "minecraft:vindicator": 0.5
+  }
+}

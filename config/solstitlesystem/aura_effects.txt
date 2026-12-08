@@ -1,0 +1,40 @@
+================================================================================
+  RARITY-BASED LIGHTNING AURA EFFECTS
+  Sol's Title System - Visual Aura Reference
+================================================================================
+
+  Lightning aura effects automatically appear around players who equip titles
+  with Mythical, Supreme, Apex, or Ultimate rarity. The lightning color and
+  intensity matches the title's rarity chroma color scheme.
+
+  Auras are purely cosmetic and do NOT grant any gameplay advantages.
+  Players can toggle aura visibility in the Title GUI.
+
+  -----------------------------------------------------------------------
+  LIGHTNING VARIANTS (by rarity)
+  -----------------------------------------------------------------------
+
+  lightning_mythical        - Mythical-tier lightning aura (white/silver bolts)
+  lightning_supreme         - Supreme-tier lightning aura (crimson bolts + ground ring)
+  lightning_apex            - Apex-tier lightning aura (purple bolts + energy orbs + double ring)
+  lightning_ultimate        - Ultimate-tier lightning aura (golden bolts + arcs + triple ring + pulse field)
+
+  -----------------------------------------------------------------------
+  HOW AURA ASSIGNMENT WORKS
+  -----------------------------------------------------------------------
+
+  By default, ALL titles with Mythical+ rarity auto-get the matching aura.
+  No configuration needed -- just equip the title!
+
+  CUSTOMIZATION OPTIONS (in vanilla_titles.json / custom_titles.json):
+
+  "aura": "auto"                  <- Auto-assign based on rarity (default)
+  "aura": "lightning_ultimate"     <- Force a specific variant
+  "aura": "none"                   <- Disable aura for this title
+  "aura": ""                       <- Same as "none"
+
+  To REMOVE the aura from a specific title, add: "aura": "none"
+
+================================================================================
+  This file is auto-generated on startup. Editing it has no effect.
+================================================================================

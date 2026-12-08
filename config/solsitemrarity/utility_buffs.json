@@ -1,0 +1,36 @@
+{
+  "configVersion": 6,
+  "enabled": true,
+  "_comment_toolCompatibilityBlacklist": "Disables connected-block and durability perks for matching mod IDs or item IDs.",
+  "toolCompatibilityBlacklist": ["tconstruct"],
+  "perkCount": {
+    "UNCOMMON": { "guaranteed": 1, "extraChance": 0.00 },
+    "RARE": { "guaranteed": 1, "extraChance": 0.35 },
+    "EPIC": { "guaranteed": 2, "extraChance": 0.00 },
+    "LEGENDARY": { "guaranteed": 2, "extraChance": 0.50 },
+    "MYTHICAL": { "guaranteed": 3, "extraChance": 0.00 },
+    "SUPREME": { "guaranteed": 3, "extraChance": 0.00 }
+  },
+  "tierWeights": {
+    "UNCOMMON": { "1": 95, "2": 5 },
+    "RARE": { "1": 70, "2": 27, "3": 3 },
+    "EPIC": { "1": 10, "2": 60, "3": 27, "4": 3 },
+    "LEGENDARY": { "2": 10, "3": 60, "4": 27, "5": 3 },
+    "MYTHICAL": { "3": 10, "4": 65, "5": 25 },
+    "SUPREME": { "5": 100 }
+  },
+  "toolPerkWeights": {
+    "ALL": { "durability_guard": 25 },
+    "PICKAXE": { "break_efficiency": 35, "ore_vein": 40 },
+    "AXE": { "break_efficiency": 35, "timber": 40 },
+    "SHOVEL": { "break_efficiency": 40, "excavation": 35 },
+    "HOE": { "harvest_replant": 40, "bountiful_harvest": 35 }
+  },
+  "breakEfficiencyBonus": [0.08, 0.14, 0.20, 0.28, 0.38],
+  "durabilityGuardChance": [0.06, 0.10, 0.15, 0.21, 0.28],
+  "areaTriggerChance": [1.00, 1.00, 1.00, 1.00, 1.00],
+  "areaExtraBlocks": [2, 4, 6, 9, 12],
+  "utilityExtraBlocks": [1, 2, 4, 6, 8],
+  "harvestYieldChance": [0.12, 0.20, 0.30, 0.42, 0.58],
+  "harvestYieldAmount": [1, 1, 1, 2, 2]
+}
